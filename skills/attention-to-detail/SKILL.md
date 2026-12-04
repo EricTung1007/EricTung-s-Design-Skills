@@ -26,6 +26,7 @@ Apply these wherever the intended experience implies them. They are acceptance c
 - Design every visible change as a consequence of an action or event. Ask what changed, why, what remains, and what the person should perceive. Where a real object, character, tool, or process is depicted, honor its established behavior even in secondary states. Motion, sound, and feedback must communicate the same event.
 - Do not hide a broken handoff behind a fade, teleport, replacement, reset, delayed callback, or overlay. These techniques are valid when they express the intended event, not when they disguise a discontinuity. Judge the perceived result; the same logical object can use different renderers if the handoff preserves its relevant state.
 - A design is not complete because its endpoints work. For an interactive change, inspect the paths between states, including during interruption, reverse travel, and environmental change. A defect on a secondary path is still a defect.
+- Make every refinement earn its place through a reason, intended experience, and observable contribution. Functional, expressive, aesthetic, narrative, and playful contributions are valid. Do not equate quality with feature count, decoration, or minimalism.
 - Be proactive: inspect adjacent behavior for the same root problem and fix in-scope instances. Do not require the user to report each direction, viewport, or interruption separately. Protect unrelated behavior and the established character of the work.
 
 ## Method
@@ -64,6 +65,8 @@ Connect behavior to real inputs and actual states when useful. Make responses pr
 - Treat sound, haptics, motion, lighting, and visual effects as expressive channels where appropriate and supported. Use them deliberately; honor relevant preferences and avoid unsolicited disruptive effects.
 - Provide appropriate feedback for touch and keyboard as well as pointer input. Do not make basic understanding depend on hover, color, sound, or animation alone.
 
+When a feature presents itself as a working game, tool, or process, implement the relevant rules, interactions, feedback, and completion/recovery conditions within its intended scope. Do not settle for a visually convincing but functionally hollow mock-up when a working implementation is requested. Verify the underlying behavior as well as its presentation. Adapt input and geometry to each supported device without unnecessarily degrading another device's established experience.
+
 A quiet or motionless moment can be part of a richly interactive experience. Vary intensity with the intended character and context. Do not mistake uniform motion or constant stimulation for depth.
 
 ### 4. Engineer continuity, causality, and responsiveness
@@ -86,6 +89,7 @@ For expressive interactive work, actively consider what happens when a person ex
 
 Treat these details as crafted experiences in their own right:
 - Derive them from the subject, identity, history, content, capabilities, or audience of the work. A discovery should feel like it belongs here and could not simply be transplanted anywhere.
+- Where the intended discovery structure spans sessions, preserve appropriate unlocked state, progress, or memory without unnecessary tracking. Where an index or help surface reveals discoveries, distinguish useful guidance from spoilers and let the user choose whether to reveal surprises. Do not invent persistence or spoiler mechanisms when they do not serve the work.
 - Integrate discoveries into natural exploratory actions and existing surfaces. Consider subtle clues, unusual but plausible interactions, multiple discovery paths, and escalating layers of depth. Do not expose every secret through labels or permanent controls.
 - Make discoveries genuinely rewarding: meaningful content, surprising behavior, humor, insight, aesthetic pleasure, or a sustained miniature experience. Where useful, let discoveries relate to one another or reveal further depth. Do not settle for a generic confetti effect or a token hidden message when the concept supports something more memorable.
 - Make secrets dependable, reversible, bounded, and safe. Consider repeated activation, interruption, return visits, and exit or recovery. Preserve unrelated user state and do not conceal essential functionality.
@@ -106,7 +110,8 @@ For an implementation request, build the refinements rather than only proposing 
 Test the actual experience through relevant runtime checks, direct inspection, representative examples, interaction tests, screenshots, or rendering checks. Inspect the details at the scale and in the context in which they are experienced. Match verification depth to the complexity and risk of the work.
 
 As applicable, check:
-- Primary tasks remain clear and dependable; the richer behavior reinforces the intention rather than diluting it.
+- Primary tasks remain clear and dependable; the richer behavior reinforces the intention rather than diluting it. Features fulfill the actual scope their design promises, rather than only looking complete.
+- Each added detail has a discernible contribution, matches the established design language, and has not introduced unnecessary friction or weakened another supported context.
 - Inputs and states produce the intended responses, including boundaries, rapid or repeated actions, interruption, reversal, and recovery.
 - Layout, typography, content, and behavior remain coherent across relevant devices, viewports, content variations, and input methods.
 - Accessibility, reduced-motion behavior, performance, responsiveness, and exit paths remain appropriate. For web interfaces, check applicable WCAG 2.2 AA requirements, including keyboard access, focus, contrast, reflow, accessible names, status messages, and pointer alternatives. Do not claim conformance from automated checks alone.

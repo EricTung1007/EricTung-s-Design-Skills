@@ -9,6 +9,16 @@ Design an experience worth having. Establish what the designer wants a person to
 
 The designer's intention is an experiential proposition, not merely a list of functional requirements, a visual style, or a rationale attached to decisions after implementation. It can be practical, emotional, intellectual, sensory, playful, narrative, or any deliberate combination. Use this method across products, interfaces, services, documents, and physical or digital experiences.
 
+## Purpose-led design
+
+Every design decision must have a reason, an intention, and a function. Adopt the Bauhaus-informed relationship between form, purpose, craft, and technology as a method, not a prescribed visual style. Function includes practical use, communication, navigation, comprehension, emotion, narrative, humor, beauty, atmosphere, and discovery. A detail may legitimately serve more than one of these.
+
+- Reason: why this choice belongs here, given the subject, context, user, medium, or constraint.
+- Intention: what experience or outcome the designer wants this choice to produce.
+- Function: what the choice actually contributes or enables, and how that contribution can be observed or assessed.
+
+Derive form and behavior from these three considerations, including what is omitted. Apply them to layout, spacing, proportions, color, typography, material, copy, controls, feedback, interaction, timing, and motion. Do not invent a justification after picking a fashionable solution. Where a choice is arbitrary or interchangeable and adds no worthwhile contribution, remove, combine, or redesign it. Do not remove expressive details merely because they lack a utilitarian function. Coherence and aesthetic pleasure are real contributions; assess whether the actual result delivers them.
+
 ## Boundaries
 
 - Honor the user's brief, constraints, decision criteria, and established identity. Distinguish what the user or original designer explicitly intended from what the artifact suggests and what you propose. Do not invent research, user needs, brand meanings, or designer intentions.
@@ -50,7 +60,7 @@ Translate the intention into a coherent set of decisions about hierarchy, compos
 
 Identify a few governing principles that can generate many consistent decisions. Draw from the actual subject matter, content, capabilities, cultural context, or personality of the work. If a metaphor or organizing idea helps, carry its logic through the relevant experience rather than applying it as surface decoration. Do not force a metaphor where none is useful.
 
-Build relationships between elements: repeated motifs, meaningful variations, visual and behavioral continuity, and intentional contrast. Reuse familiar conventions where they help people understand or operate the work. Make departures where the intended experience benefits from them. Distinctiveness can arise from familiar elements arranged with unusually precise judgment; novelty alone does not establish identity.
+Build relationships between elements: repeated motifs, meaningful variations, visual and behavioral continuity, and intentional contrast. Treat stylistic identity as a system: preserve its characteristic visual language, content, tone, and behavior across newly introduced features and states. Reference the actual work rather than approximating it with a generic fashionable equivalent. Derive any deviation from a specific reason. Reuse familiar conventions where they help people understand or operate the work. Make departures where the intended experience benefits from them. Distinctiveness can arise from familiar elements arranged with unusually precise judgment; novelty alone does not establish identity.
 
 ### 4. Derive decisions from the intention, not the reverse
 
@@ -59,7 +69,7 @@ For consequential choices, ask:
 | Question | What to establish |
 |---|---|
 | What experience am I trying to create here? | The intended perception, feeling, understanding, or behavior at this moment. |
-| Why does this element exist? | Its contribution to the experience or a real constraint. |
+| Why does this element exist? | Its reason, intended outcome, actual function, or a real constraint. |
 | Why here, now, and in this form? | Fit with the surrounding experience, hierarchy, medium, and context. |
 | How does it relate to the rest of the work? | A coherent visual, conceptual, or behavioral relationship. |
 | What would change if it were replaced or removed? | Whether it contributes meaningfully or is merely a default. |
@@ -83,7 +93,9 @@ Make the intention perceptible through the artifact itself, rather than relying 
 
 When a defect exposes a contradiction in the underlying concept or architecture, correct that contradiction within scope instead of accumulating local exceptions. For instance, if a single enduring entity is repeatedly reset on navigation, establish its shared identity and lifecycle rather than tuning each entrance separately. Do not replace a distinctive existing interaction with a generic fallback solely because the original is hard to implement. Simplify only when it better serves the intention or a genuine constraint requires it; preserve the essential experience.
 
-Represent meaningful real states and processes faithfully. Use behavior to communicate when legible; use explicit language where instructions, consent, status, errors, or accessible alternatives are needed. Carry the same design character into functional details instead of treating them as an afterthought.
+Represent meaningful real states and processes faithfully. Use behavior to communicate when legible; use explicit language where instructions, consent, status, errors, or accessible alternatives are needed. Carry the same design character into functional details instead of treating them as an afterthought. When an experience promises a recognizable tool, game, or capability, decide its intended scope and deliver the behavior it promises, not a decorative imitation. If an interaction is deliberately fictional or simplified, make its limits coherent. Ground expressive concepts in real subject matter and verified content; never invent facts to complete a metaphor. Keep essential content and primary tasks directly accessible even when an optional exploratory path is elaborate.
+
+Derive device-specific layouts and input behavior from the same intended experience. Adapt geometry, controls, and pacing to each environment rather than shrinking a desktop design or replacing its established strengths to accommodate mobile. Preserve the intended capabilities across supported contexts; explicitly justify any unavoidable differences.
 
 When a deeper craft pass is warranted, use the attention-to-detail skill if available. Give it the experiential intention and established design language so its refinements extend the same experience.
 
@@ -100,7 +112,8 @@ Take responsibility for consequential creative choices within the brief. Develop
 ## Completion check
 
 - Is the intended experience concrete enough to guide decisions before implementation?
-- Can consequential choices be traced to that experience, actual context, or real constraints without invented rationales?
+- Can consequential choices be traced to a reason, intention, and actual function, grounded in the experience, context, or real constraints without invented rationales?
+- Does the design fulfill its promised capabilities and preserve its characteristic identity across supported contexts?
 - Does the artifact feel specific to its subject and have a coherent point of view, rather than a generic template with different content?
 - Do form, content, behavior, and details reinforce the same experience across relevant states and transitions?
 - Do persistent entities retain their identity, do actors behave in line with their purpose, and do changes follow the experience's established logic where applicable?

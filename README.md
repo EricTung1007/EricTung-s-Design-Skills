@@ -4,6 +4,8 @@ Two complementary agent skills for deliberate design, continuity, and exceptiona
 
 Design should produce a particular experience. Its details should reward attention and exploration, rather than merely make the surface look polished.
 
+**Every design decision must have a reason, an intention, and a function.** This is a Bauhaus-informed, purpose-led approach: form and behavior follow the intended contribution, with art, craft, and technology working together. Function includes practical use, communication, beauty, emotion, narrative, and play. This is a design method, not a requirement for minimalism or a particular aesthetic.
+
 An experience has continuity: things that are meant to persist keep their identity, actions have reasons, and every supported transition deserves the same care as the default state. These skills turn that philosophy into design decisions, implementation rules, and observable verification criteria. They are portable across projects, media, and frameworks; no particular visual style, animation, or feature is mandatory.
 
 ## Skills

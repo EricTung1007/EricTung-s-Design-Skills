@@ -30,6 +30,20 @@ For each significant decision, compare the actual alternatives by the intended e
 
 Do not copy the mechanisms when the intent differs. A static interface, simple instant transition, conventional form, or quiet resting state may be more intentional than a complex effect.
 
+### Reason, intention, function audit
+
+For a consequential choice, record a compact chain: context or reason → intended outcome → actual contribution → observable evidence. Compare a plausible alternative and the effect of removing the choice. Do not require a written record for every minor adjustment or rationalize a choice after the fact.
+
+| Choice | Reason and intention | Function and evidence |
+| --- | --- | --- |
+| A prominent central interactive object | It is the focus of exploration and expresses the work's identity | Layout and input keep it discoverable and usable; its position and motion communicate continuity |
+| A deliberately strange or humorous illustration | Its visual language establishes the work's personality | Preserves the specific character of its reference instead of defaulting to generic polished art |
+| A simulated instrument or playable game | Exploration should reveal a meaningful, operable capability | The promised rules and interactions actually work, including relevant completion and return paths |
+| A persistent progress record and optional spoiler reveal | Encourage revisits without forcing disclosure | Progress survives the intended lifecycle; curious users can choose whether to reveal hints |
+| Device-specific interaction geometry | Pointer and touch environments afford different actions | Each supported context remains usable and retains the experience's essential capabilities |
+
+These are illustrative, not a mandatory feature list. Aesthetic and expressive decisions can be evaluated through direct inspection and coherence with the brief; do not claim measured audience effects without evidence.
+
 ## 3. Review the concept before treating symptoms
 
 Ask what the person believes exists, what changed, why it changed, and how they know. Inspect sequences, not just screens. If the result breaks the intended logic, consider whether shared state, layout, lifecycle, or the creative concept itself needs adjustment before adding local patches.
