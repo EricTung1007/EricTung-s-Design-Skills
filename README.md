@@ -4,12 +4,14 @@ Two complementary agent skills for deliberate design, continuity, and exceptiona
 
 Design should produce a particular experience. Its details should reward attention and exploration, rather than merely make the surface look polished.
 
+An experience has continuity: things that are meant to persist keep their identity, actions have reasons, and every supported transition deserves the same care as the default state. These skills turn that philosophy into design decisions, implementation rules, and observable verification criteria. They are portable across projects, media, and frameworks; no particular visual style, animation, or feature is mandatory.
+
 ## Skills
 
 | Skill | Purpose |
 | --- | --- |
-| [design-intention](skills/design-intention/SKILL.md) | Define the intended experience, then derive design decisions from it. |
-| [attention-to-detail](skills/attention-to-detail/SKILL.md) | Pursue unusually detailed craftsmanship, rich interactions, responsive behavior, and discoverable depth. |
+| [design-intention](skills/design-intention/SKILL.md) | Establish the intended experience, internal logic, purposeful behavior, and coherent design decisions. |
+| [attention-to-detail](skills/attention-to-detail/SKILL.md) | Pursue unusually detailed craftsmanship, persistent identity, causal and interruptible transitions, responsive behavior, and discoverable depth. |
 
 Use either skill independently, or use `design-intention` to establish the experiential direction and `attention-to-detail` to refine its execution.
 
@@ -59,6 +61,8 @@ For manual installations, pull the repository and replace the installed copies a
 - Apply `design-intention` before choosing the visual and behavioral direction for a new experience.
 - Apply `attention-to-detail` to refine interactions, transitions, edge cases, and discoverable details.
 - Apply both when designing or refining an experience that should feel deliberately authored and reward exploration.
+
+For complex work, each skill includes a focused reference: [Intent in action](skills/design-intention/references/intent-in-action.md) and [Continuity and verification](skills/attention-to-detail/references/continuity-and-verification.md). The examples illustrate transferable reasoning and regression checks, not a feature checklist. A successful build alone is not evidence that an interaction feels coherent.
 
 ## Contributing
 

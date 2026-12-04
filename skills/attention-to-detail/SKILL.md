@@ -1,6 +1,6 @@
 ---
 name: attention-to-detail
-description: "Pursue exceptional, unusually dense craftsmanship and richly interactive experiences through responsive behavior, layered microinteractions, precise visual and behavioral details, meaningful edge cases, and discoverable depth. Use when creating or refining experiences that should reward attention, feel alive, exhibit meticulous craft, or contain easter eggs, hidden interactions, or expressive polish."
+description: "Pursue exceptionally detailed, richly interactive craftsmanship: preserve object identity and state continuity, choreograph causal motion, handle interruptions and every relevant state transition, refine responsive behavior and microinteractions, and reward exploration. Use for design implementation, interaction polish, animation, responsive UI, easter eggs, continuity defects, or craft reviews."
 ---
 
 # Attention to Detail
@@ -17,6 +17,16 @@ High craftsmanship does not require high interface density. A simple-looking sur
 - Treat ambitious detail and rich interactivity as positive goals for in-scope expressive work. Do not use complexity, restraint, or optionality as blanket reasons to reject a worthwhile idea. Judge its actual experiential benefit and cost. Do not turn a narrowly scoped fix into an unrelated feature expansion.
 - Keep essential functions legible, dependable, accessible, and safe. Preserve primary tasks, consent, critical status, and understandable errors. Do not introduce unnecessary data collection, permissions, or unrelated dependencies for polish.
 - Respect serious, safety-critical, regulated, or time-critical contexts. Richness there can mean exceptional precision, clarity, responsive feedback, and recovery rather than playful distraction. Use the medium's strengths; do not invent motion for a static artifact.
+
+## Non-negotiable craft rules
+
+Apply these wherever the intended experience implies them. They are acceptance criteria, not optional polish.
+
+- Treat the experience as one continuing world, not a collection of screenshots. A persistent object is the same object throughout navigation, transformations, resize, and interaction. Preserve its meaningful state, including position, orientation, velocity, appearance, ownership, progress, or selection, unless an intentional action changes it.
+- Design every visible change as a consequence of an action or event. Ask what changed, why, what remains, and what the person should perceive. Where a real object, character, tool, or process is depicted, honor its established behavior even in secondary states. Motion, sound, and feedback must communicate the same event.
+- Do not hide a broken handoff behind a fade, teleport, replacement, reset, delayed callback, or overlay. These techniques are valid when they express the intended event, not when they disguise a discontinuity. Judge the perceived result; the same logical object can use different renderers if the handoff preserves its relevant state.
+- A design is not complete because its endpoints work. For an interactive change, inspect the paths between states, including during interruption, reverse travel, and environmental change. A defect on a secondary path is still a defect.
+- Be proactive: inspect adjacent behavior for the same root problem and fix in-scope instances. Do not require the user to report each direction, viewport, or interruption separately. Protect unrelated behavior and the established character of the work.
 
 ## Method
 
@@ -56,7 +66,21 @@ Connect behavior to real inputs and actual states when useful. Make responses pr
 
 A quiet or motionless moment can be part of a richly interactive experience. Vary intensity with the intended character and context. Do not mistake uniform motion or constant stimulation for depth.
 
-### 4. Reward curiosity with discoverable depth
+### 4. Engineer continuity, causality, and responsiveness
+
+For substantial interactive work or a continuity defect, read [Continuity and verification](references/continuity-and-verification.md) and apply its relevant procedures.
+
+**Object identity and handoff.** Identify persistent entities and their invariants before changing their behavior. Inspect state ownership, component lifecycle, coordinate spaces, layout, animations, and asynchronous work. Prefer one authoritative logical state with explicit handoffs between representations. When a new renderer takes over, initialize it from the current object, not a default pose or endpoint. Capture live geometry and progress when a transition starts or is interrupted. Keep the object visible and singular when the experience calls for it. If it splits, morphs, or leaves, the transformation must originate from that object.
+
+**Behavior and motivation.** For anthropomorphic or process-like elements, define their role, current job, target, reason to move, and behavior while waiting. A worker with unfinished work should not vanish because one subtask ends. When idle, retain a meaningful resting state if its continued presence is implied. Enter, leave, pause, resume, and transfer work for reasons consistent with that role. Do not imply actual work where none is happening.
+
+**Transition contract.** Identify the supported stable and transitional states, valid events, and affected entities. Define for each reachable directed transition what stays invariant, what moves or changes, the trigger and sequence, completion, and interruption/reversal behavior. Include independent interactions that can overlap. Coordinate transitions with each other; keep decorative work from blocking urgent feedback or independent input. Avoid arbitrary waits, orphaned timers, stale callbacks, and conflicting animations. Retarget from the current rendered state when the user changes their mind. Honor reduced motion without breaking identity or function. Do not add nonexistent transitions merely to fill a matrix.
+
+**Environment changes.** Treat scrolling, viewport resizing, orientation changes, virtual keyboards, focus changes, input modality, and layout changes as events while the experience is running. Preserve spatial anchors and state according to the intention. Keep active controls visible and operable without unexpectedly shifting unrelated objects. Inspect the actual viewport and coordinate systems; do not assume desktop geometry or that a responsive screenshot proves interactive behavior.
+
+**Depth in motion.** Inspect approaches, contact, release, rest, and aftermath, not just the central effect. Consider the material, geometry, timing, direction, velocity, constraints, and reaction of related elements when they matter. Keep all relevant representations consistent with the implied rules. Favor immediate acknowledgment and purposeful motion; deliberate delays are justified only by the experience or real work. A convincing stylized effect need not simulate everything.
+
+### 5. Reward curiosity with discoverable depth
 
 For expressive interactive work, actively consider what happens when a person explores beyond the expected path. Seek opportunities for thoughtful surprises, hidden interactions, small contextual responses, and deeper discoveries. When the brief supports them, implement the strongest ideas rather than merely listing them as optional suggestions. Easter eggs are particularly valuable when they contribute to the work's identity; they are not required in every product or every narrow task.
 
@@ -69,7 +93,7 @@ Treat these details as crafted experiences in their own right:
 
 A person who discovers nothing must still receive an excellent experience. A curious person should be able to find additional layers of care without the ordinary interface becoming busier. Where a playful discovery would conflict with the intended experience, apply the same ambition to precision, usability, and contextual behavior instead.
 
-### 5. Execute with ambition and engineering discipline
+### 6. Execute with ambition and engineering discipline
 
 Inspect architecture, dependencies, existing behavior, and conventions before editing. Choose implementations that deliver the intended quality reliably. Reuse native capabilities and existing patterns when they meet the desired standard; introduce more sophisticated techniques when a concrete experiential benefit justifies them. Prefer the simplest implementation that achieves exceptional craft, not the smallest implementation that technically works.
 
@@ -77,7 +101,7 @@ Do not avoid a valuable in-scope detail merely because it exceeds a routine poli
 
 For an implementation request, build the refinements rather than only proposing them. For design or critique work, deliver the requested artifact or concrete, prioritized findings without inventing an implementation mandate.
 
-### 6. Verify at the point of use
+### 7. Verify at the point of use
 
 Test the actual experience through relevant runtime checks, direct inspection, representative examples, interaction tests, screenshots, or rendering checks. Inspect the details at the scale and in the context in which they are experienced. Match verification depth to the complexity and risk of the work.
 
@@ -88,6 +112,8 @@ As applicable, check:
 - Accessibility, reduced-motion behavior, performance, responsiveness, and exit paths remain appropriate. For web interfaces, check applicable WCAG 2.2 AA requirements, including keyboard access, focus, contrast, reflow, accessible names, status messages, and pointer alternatives. Do not claim conformance from automated checks alone.
 - Discoveries trigger as intended, reward exploration, and restore normal behavior without losing unrelated state. Ordinary users do not pay unnecessary cognitive or performance costs for unused features.
 - Small details actually feel coherent in combination. Inspect the experience in motion when relevant, not just its individual frames or screenshots.
+
+For meaningful stateful changes, enumerate reachable directed transitions of the affected subsystem and exercise each supported direction, including non-default entry points, overlaps, interruption and recovery. Check actual intermediate frames and timing, not only final screenshots or eventual assertions. Use focused automated checks for identity, geometry, progress, input and cleanup invariants where feasible, plus visual/runtime inspection for perceptual behavior. Record which paths and environments were actually tested and any omitted paths with reasons. Reproduce a reported defect before fixing it when possible, then verify the exact reproduction and its relevant siblings. Do not report a whole transition system as verified when only a subset was exercised.
 
 Do not claim runtime functionality, compatibility, physical accuracy, or experiential quality from compilation alone. Use focused regression checks for changes likely to break again. If direct verification is unavailable, identify the gap instead of declaring success.
 

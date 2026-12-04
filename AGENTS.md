@@ -24,7 +24,7 @@ This repository contains two independent Agent Skills. If a user asks you to ins
 | `design-intention` | `skills/design-intention/SKILL.md` | Establish or evaluate the intended experience and derive a coherent design. |
 | `attention-to-detail` | `skills/attention-to-detail/SKILL.md` | Refine craftsmanship, interactions, edge cases, and discoverable depth. |
 
-When both are relevant, use `design-intention` first to establish the direction, then use `attention-to-detail` to deepen execution. Read the full applicable skill instructions rather than relying on these summaries.
+When both are relevant, use `design-intention` first to establish the direction, then use `attention-to-detail` to deepen execution. Read the full applicable skill instructions rather than relying on these summaries. Load the relevant bundled references for substantial interaction or continuity work; each skill remains independently usable. Preserve the full skill directory on installation or update, including its references.
 
 ## Maintenance
 

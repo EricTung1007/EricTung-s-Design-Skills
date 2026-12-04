@@ -1,6 +1,6 @@
 ---
 name: design-intention
-description: "Design experiences from a deliberate experiential intention: identify what the designer wants people to perceive, feel, understand, and do, then derive a coherent design language and behavior that produce that experience. Use when creating or redesigning experiences, defining creative direction, evaluating design decisions, or replacing generic, template-like, or incoherent design."
+description: "Derive coherent, deliberately authored experiences from the designer's intention: identify what people should perceive, feel, understand, and do; define the world's rules, meaningful entities, and behavioral motivations; make form, interactions, transitions, and details serve that intention. Use for creative direction, design or redesign, interaction concepts, design critique, or generic and incoherent experiences."
 ---
 
 # Design Intention
@@ -32,7 +32,19 @@ Determine:
 
 Capture the intention in a short, specific working statement before choosing consequential forms or interactions. Replace vague adjectives such as premium, modern, immersive, or playful with descriptions of what the person would actually encounter and experience. Avoid writing a manifesto. Ask only about unresolved choices that materially change the outcome; resolve ordinary ambiguities from evidence and reasonable design judgment.
 
-### 2. Derive an authored design language
+### 2. Establish the experience's internal logic
+
+Before choosing consequential interactions, identify what the artifact claims to be and what its elements mean to a person. Establish only the rules that matter for this particular work; a conventional utility need not invent a fictional world.
+
+- Identify the central experiential concept and the elements a person should recognize as persistent entities, temporary representations, controls, indicators, or independent actors. For each important entity, establish what it is, what it can do, what survives changes of context, and what may change it.
+- If a metaphor implies material, space, physical laws, chronology, agency, or causality, follow those implications through the relevant states. Ask what would happen in that world, not what transition is easiest to implement. Preserve the rules when the medium or representation changes. Explicitly choose any intentional exception and ensure it is understandable.
+- For anything presented as acting with purpose, determine its objective, current task, trigger, next action, and behavior when it has nothing to do. A transition should have a reason in the experience: a worker completes or pauses a task, an object moves to a destination, a view changes to serve a goal. Do not invent work or motivation for an element that is merely a status indicator.
+- Distinguish changing the view from changing the thing being viewed. If a person expects one object or process to persist, preserve its perceived identity and meaningful state across contexts. A change of style or representation should read as a transformation of the same entity when that is the intention.
+- Identify where attention belongs at each moment. Derive hierarchy, placement, choreography, pacing, and environmental response from that focus. If a central object or action has moved or shrunk without an experiential reason, reconsider the layout rather than decorating the resulting problem.
+
+For a significant interaction concept or redesign, use [Intent in action](references/intent-in-action.md) to turn this logic into observable acceptance criteria. These are working design decisions, not an additional user-facing deliverable unless requested.
+
+### 3. Derive an authored design language
 
 Translate the intention into a coherent set of decisions about hierarchy, composition, rhythm, typography, color, material, language, imagery, interaction, timing, motion, sound, and treatment of states, as applicable. Start with what this experience requires, not with a familiar template or component library showcase.
 
@@ -40,7 +52,7 @@ Identify a few governing principles that can generate many consistent decisions.
 
 Build relationships between elements: repeated motifs, meaningful variations, visual and behavioral continuity, and intentional contrast. Reuse familiar conventions where they help people understand or operate the work. Make departures where the intended experience benefits from them. Distinctiveness can arise from familiar elements arranged with unusually precise judgment; novelty alone does not establish identity.
 
-### 3. Derive decisions from the intention, not the reverse
+### 4. Derive decisions from the intention, not the reverse
 
 For consequential choices, ask:
 
@@ -53,9 +65,11 @@ For consequential choices, ask:
 | What would change if it were replaced or removed? | Whether it contributes meaningfully or is merely a default. |
 | What does it cost? | Attention, effort, accessibility, delay, complexity, maintenance, or other relevant trade-offs. |
 
+Extend the same reasoning to absences, timing, and transitions: why does an entity appear, remain, move, wait, change, or leave? What happens if the person interrupts it, changes context, or returns? Why does one element respond while another stays still? If the only answer is component lifecycle, a library default, convenience, or a timer expiring, examine whether the implementation contradicts the intended experience. A deliberate static, instantaneous, or conventional response can be the right answer.
+
 Apply these questions before implementation and revisit them when the result exposes a problem. Do not use the intention to rationalize a preselected aesthetic. Compare alternatives where useful against the same intended experience. Retain the richest or simplest expression that best serves it, not automatically the most conventional or the most elaborate.
 
-### 4. Eliminate generic design through specificity
+### 5. Eliminate generic design through specificity
 
 Inspect for choices that feel interchangeable with unrelated products: boilerplate copy, decorative filler, arbitrary cards or badges, fashionable effects without a role, generic imagery, identical treatment of unequal content, and disconnected interactions. These are signals to investigate, not a prohibited list of components or styles.
 
@@ -63,19 +77,21 @@ Apply a substitution test: if the product name, subject, or content were replace
 
 Look for both excess and absence. Remove or rework elements that dilute the intended experience. Add missing expression, depth, character, or behavior when the artifact feels generic because it has not carried its intention far enough. Do not reduce the design to bare utility merely to eliminate superficial ornament.
 
-### 5. Express the intention throughout the experience
+### 6. Express the intention throughout the experience
 
-Make the intention perceptible through the artifact itself, rather than relying on a separate explanation. Use the properties of the medium to create the intended effect. Consider first impressions, pacing, ordinary use, transitions, interactions, feedback, exceptional states, and return visits. A beautiful component that breaks the overall experience is a failed decision.
+Make the intention perceptible through the artifact itself, rather than relying on a separate explanation. Use the properties of the medium to create the intended effect. Consider first impressions, pacing, ordinary use, transitions, interactions, feedback, exceptional states, and return visits. A beautiful component that breaks the overall experience is a failed decision. Treat transitions as part of the designed experience, not as connective effects added at the end. Carry the same experiential logic across all supported paths, including interruption, return, and device changes. Preserve the user's mental model rather than composing independently attractive screens.
+
+When a defect exposes a contradiction in the underlying concept or architecture, correct that contradiction within scope instead of accumulating local exceptions. For instance, if a single enduring entity is repeatedly reset on navigation, establish its shared identity and lifecycle rather than tuning each entrance separately. Do not replace a distinctive existing interaction with a generic fallback solely because the original is hard to implement. Simplify only when it better serves the intention or a genuine constraint requires it; preserve the essential experience.
 
 Represent meaningful real states and processes faithfully. Use behavior to communicate when legible; use explicit language where instructions, consent, status, errors, or accessible alternatives are needed. Carry the same design character into functional details instead of treating them as an afterthought.
 
 When a deeper craft pass is warranted, use the attention-to-detail skill if available. Give it the experiential intention and established design language so its refinements extend the same experience.
 
-### 6. Execute and verify
+### 7. Execute and verify
 
 Implement the requested work when implementation is in scope. Inspect the actual result in its medium and relevant contexts. Compare what a person would encounter with the experiential intention: does the artifact convey the desired character, support the intended actions, and create the intended progression? Check representative content and states, accessibility, and functional behavior. Distinguish observed behavior from inferred audience reactions; do not claim that users feel a particular way without evidence.
 
-For review-only work, identify concrete mismatches between intention and execution, their experiential consequences, and actionable corrections. Do not redesign without authorization. Correct concrete failures before declaring an implementation complete.
+For review-only work, identify concrete mismatches between intention and execution, their experiential consequences, and actionable corrections. Do not redesign without authorization. Correct concrete failures before declaring an implementation complete. Check the inferred rules against observable behavior, including atypical paths and transitions. When a user reports the same class of issue repeatedly, identify the general rule being violated and inspect other in-scope instances. Do not turn an isolated example into a universal design requirement; preserve the underlying intention.
 
 ## Creative autonomy
 
@@ -86,7 +102,9 @@ Take responsibility for consequential creative choices within the brief. Develop
 - Is the intended experience concrete enough to guide decisions before implementation?
 - Can consequential choices be traced to that experience, actual context, or real constraints without invented rationales?
 - Does the artifact feel specific to its subject and have a coherent point of view, rather than a generic template with different content?
-- Do form, content, behavior, and details reinforce the same experience across relevant states?
+- Do form, content, behavior, and details reinforce the same experience across relevant states and transitions?
+- Do persistent entities retain their identity, do actors behave in line with their purpose, and do changes follow the experience's established logic where applicable?
+- Does the design still make sense without a written explanation of its intended effect?
 - Have missing expressive opportunities as well as distracting elements been addressed within scope?
 - Have relevant functional claims been verified, and are unverified experiential judgments and other limitations explicit?
 
