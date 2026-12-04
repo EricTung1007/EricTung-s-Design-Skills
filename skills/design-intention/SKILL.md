@@ -9,6 +9,14 @@ Design an experience worth having. Establish what the designer wants a person to
 
 The designer's intention is an experiential proposition, not merely a list of functional requirements, a visual style, or a rationale attached to decisions after implementation. It can be practical, emotional, intellectual, sensory, playful, narrative, or any deliberate combination. Use this method across products, interfaces, services, documents, and physical or digital experiences.
 
+## Feedback and discovery are design decisions
+
+Every interaction must have perceptible feedback unless its absence is a deliberate, explicitly justified design decision. Define what a person should understand or experience from each action: recognition of input, ongoing response, outcome, rejection, or recovery as applicable. A direct change in content, geometry, or state can be the response. Do not require an extra effect where the interaction itself already communicates the result.
+
+Design feedback as part of the experience's logic. Derive its form, intensity, timing, and continuity from the action, the entity involved, the current state, and the intended outcome. Preserve the user's mental model and meaningful object state. If no feedback is intended, name the specific interaction and reason; never leave an unexplained silence or suppress essential status and accessible feedback.
+
+For expressive experiences, aim for surprising richness in behavior without crowding the visible interface. Make the ordinary experience clear and dependable, then reward deeper exploration with responses that emerge from the work's own identity and rules. Design for the curious person's sense of discovery as well as the first-time user's clarity. A surprise must make sense in retrospect; random decoration, unrelated novelty, and mandatory gimmicks do not qualify. Prioritize and coordinate responses when multiple elements react, so the primary action remains legible.
+
 ## Purpose-led design
 
 Every design decision must have a reason, an intention, and a function. Adopt the Bauhaus-informed relationship between form, purpose, craft, and technology as a method, not a prescribed visual style. Function includes practical use, communication, navigation, comprehension, emotion, narrative, humor, beauty, atmosphere, and discovery. A detail may legitimately serve more than one of these.
@@ -117,6 +125,8 @@ Take responsibility for consequential creative choices within the brief. Develop
 - Does the artifact feel specific to its subject and have a coherent point of view, rather than a generic template with different content?
 - Do form, content, behavior, and details reinforce the same experience across relevant states and transitions?
 - Do persistent entities retain their identity, do actors behave in line with their purpose, and do changes follow the experience's established logic where applicable?
+- Does every supported interaction in scope have feedback that serves its intended function and preserves continuity, or an explicitly stated and defensible reason for its absence?
+- Where expression and discovery are intended, does the experience contain surprising depth without crowding ordinary use or weakening its internal logic?
 - Does the design still make sense without a written explanation of its intended effect?
 - Have missing expressive opportunities as well as distracting elements been addressed within scope?
 - Have relevant functional claims been verified, and are unverified experiential judgments and other limitations explicit?

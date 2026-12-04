@@ -1,6 +1,6 @@
 ---
 name: attention-to-detail
-description: "Pursue exceptionally detailed, richly interactive craftsmanship: preserve object identity and state continuity, choreograph causal motion, handle interruptions and every relevant state transition, refine responsive behavior and microinteractions, and reward exploration. Use for design implementation, interaction polish, animation, responsive UI, easter eggs, continuity defects, or craft reviews."
+description: "Pursue almost obsessive craftsmanship, universal interaction feedback, surprising but uncluttered depth, persistent object identity, causal and interruptible transitions, and responsive behavior. Use for design implementation, interaction polish, animation, responsive UI, easter eggs, continuity defects, or craft reviews."
 ---
 
 # Attention to Detail
@@ -17,6 +17,16 @@ High craftsmanship does not require high interface density. A simple-looking sur
 - Treat ambitious detail and rich interactivity as positive goals for in-scope expressive work. Do not use complexity, restraint, or optionality as blanket reasons to reject a worthwhile idea. Judge its actual experiential benefit and cost. Do not turn a narrowly scoped fix into an unrelated feature expansion.
 - Keep essential functions legible, dependable, accessible, and safe. Preserve primary tasks, consent, critical status, and understandable errors. Do not introduce unnecessary data collection, permissions, or unrelated dependencies for polish.
 - Respect serious, safety-critical, regulated, or time-critical contexts. Richness there can mean exceptional precision, clarity, responsive feedback, and recovery rather than playful distraction. Use the medium's strengths; do not invent motion for a static artifact.
+
+## Universal interaction feedback (mandatory)
+
+**Every interaction must have perceptible, intentional feedback.** Treat any interaction without feedback as a defect unless its omission has a specific, explicitly stated reason. This is a coverage requirement for every supported interaction in the affected scope, not a suggestion to add a few microinteractions.
+
+- Inventory actual interactions, including ordinary, secondary, hidden, continuous, repeated, unsuccessful, and interrupted actions. Cover each applicable phase: invitation or affordance, receipt of input, in-progress manipulation or work, outcome, cancellation, rejection, and recovery. Include pointer, touch, keyboard, assistive input, and relevant environmental changes. Do not add imaginary interactions just to satisfy the inventory.
+- Feedback must tell the person what happened, what is happening, or why nothing changed. A meaningful native response or direct change of the manipulated object can be sufficient; no redundant animation, sound, toast, or label is required. Distinguish prompt acknowledgment from actual completion. Never misrepresent real state.
+- If an interaction or relevant phase deliberately has no perceptible feedback, explicitly record the interaction, omitted feedback, concrete reason, and why the omission better serves the intention. Examples may include a justified privacy requirement, preserving a deliberate mystery, or avoiding interference with a higher-priority signal. "Minimalism," "not necessary," implementation inconvenience, and blanket exemptions are insufficient without context-specific reasoning. Missing essential status, accessible feedback, or critical error communication cannot be excused as style.
+- Derive the response from the interaction's meaning, actual input, current state, and the experience's established rules. Preserve identity, geometry, and causal continuity. Feedback may be immediate, continuous, deferred for a real reason, or quietly expressed; never insert arbitrary delays, jump cuts, unrelated effects, or generic celebration to meet a quota.
+- For substantial interaction work, use the [feedback and surprise coverage guide](references/feedback-and-surprise.md). For a narrow fix, audit the affected interaction family and related paths. State deliberate omissions in the delivery summary or a concise project-appropriate verification record; do not clutter the interface with design rationales.
 
 ## Non-negotiable craft rules
 
@@ -83,7 +93,15 @@ For substantial interactive work or a continuity defect, read [Continuity and ve
 
 **Depth in motion.** Inspect approaches, contact, release, rest, and aftermath, not just the central effect. Consider the material, geometry, timing, direction, velocity, constraints, and reaction of related elements when they matter. Keep all relevant representations consistent with the implied rules. Favor immediate acknowledgment and purposeful motion; deliberate delays are justified only by the experience or real work. A convincing stylized effect need not simulate everything.
 
-### 5. Reward curiosity with discoverable depth
+### 5. Create surprising depth without crowding the experience
+
+Aim for an exceptional density of discoveries and expressive responses within the intended scope. Make people repeatedly encounter details they did not expect a designer to have considered. Do not confuse a calm first impression with shallow behavior. For expressive work, actively search for substantially more meaningful possibilities than the obvious interaction set; implement the strongest coherent ideas, including ambitious ones when justified. A conventional hover effect alone is not evidence of this depth.
+
+Layer responses in time and context rather than displaying them all at once. Keep everyday interactions dependable and clear; reveal additional character through how an existing surface responds to input, meaningful combinations, uncommon states, deliberate exploration, repeated visits, and interactions between related entities. A surprising response should feel unexpected before discovery and understandable afterward. It must follow the intention, causal rules, persistent identity, and state continuity of the work.
+
+Give each moment an attentional priority. Let essential feedback remain immediate and legible; coordinate secondary effects so they do not compete, delay, or obscure it. Prefer integrated, context-sensitive responses over permanent extra controls, notification piles, or unrelated effects. Do not rely on random variation, forced novelty, perpetual motion, or feature count as a substitute for imagination. Avoid turning ordinary repetition into a burden. Provide appropriate reduced-motion and accessibility equivalents without suppressing essential feedback or the meaningful discovery itself.
+
+### 6. Reward curiosity with discoverable depth
 
 For expressive interactive work, actively consider what happens when a person explores beyond the expected path. Seek opportunities for thoughtful surprises, hidden interactions, small contextual responses, and deeper discoveries. When the brief supports them, implement the strongest ideas rather than merely listing them as optional suggestions. Easter eggs are particularly valuable when they contribute to the work's identity; they are not required in every product or every narrow task.
 
@@ -97,7 +115,7 @@ Treat these details as crafted experiences in their own right:
 
 A person who discovers nothing must still receive an excellent experience. A curious person should be able to find additional layers of care without the ordinary interface becoming busier. Where a playful discovery would conflict with the intended experience, apply the same ambition to precision, usability, and contextual behavior instead.
 
-### 6. Execute with ambition and engineering discipline
+### 7. Execute with ambition and engineering discipline
 
 Inspect architecture, dependencies, existing behavior, and conventions before editing. Choose implementations that deliver the intended quality reliably. Reuse native capabilities and existing patterns when they meet the desired standard; introduce more sophisticated techniques when a concrete experiential benefit justifies them. Prefer the simplest implementation that achieves exceptional craft, not the smallest implementation that technically works.
 
@@ -105,11 +123,13 @@ Do not avoid a valuable in-scope detail merely because it exceeds a routine poli
 
 For an implementation request, build the refinements rather than only proposing them. For design or critique work, deliver the requested artifact or concrete, prioritized findings without inventing an implementation mandate.
 
-### 7. Verify at the point of use
+### 8. Verify at the point of use
 
 Test the actual experience through relevant runtime checks, direct inspection, representative examples, interaction tests, screenshots, or rendering checks. Inspect the details at the scale and in the context in which they are experienced. Match verification depth to the complexity and risk of the work.
 
 As applicable, check:
+- Every supported interaction in scope has perceptible, meaningful feedback in each applicable phase, or an explicitly stated, context-specific omission. Test failed, repeated, interrupted, continuous, and hidden interactions alongside normal ones. Check that feedback is accessible, truthful, timely, and does not break continuity. Record actual coverage and omissions; no silent gaps.
+- Expressive work offers surprising depth through coherent, context-sensitive responses and discoveries. Inspect ordinary use for competing effects, repeated friction, clutter, and lost hierarchy. Inspect exploratory use for missed opportunities and shallow or arbitrary responses.
 - Primary tasks remain clear and dependable; the richer behavior reinforces the intention rather than diluting it. Features fulfill the actual scope their design promises, rather than only looking complete.
 - Each added detail has a discernible contribution, matches the established design language, and has not introduced unnecessary friction or weakened another supported context.
 - Inputs and states produce the intended responses, including boundaries, rapid or repeated actions, interruption, reversal, and recovery.
@@ -126,6 +146,6 @@ Do not claim runtime functionality, compatibility, physical accuracy, or experie
 
 Before finishing a substantial craft pass, revisit the result with the original intention in mind. Look specifically for remaining generic behavior, neglected states, shallow interactions, and opportunities for meaningful discoveries. Ask whether the experience genuinely rewards attention at multiple scales or merely looks polished. Implement worthwhile in-scope refinements when practical; do not stop at the first acceptable solution.
 
-Stop when the intended level of craft is achieved, meaningful defects are resolved, and further work would have little experiential benefit relative to its cost or exceed the brief. No fixed feature count is required; judge the richness, coherence, and quality of the actual result. Deliver the result, material changes, and actual verification outcomes. Keep internal review notes out of the artifact unless they serve a real purpose.
+Stop when the intended level of craft is achieved, meaningful defects are resolved, and further work would have little experiential benefit relative to its cost or exceed the brief. No fixed feature count is required; judge the richness, coherence, and quality of the actual result. Universal interaction feedback is a completion gate: do not declare the affected experience complete while any supported interaction lacks feedback without a stated, defensible reason. Deliver the result, material changes, and actual verification outcomes. Keep internal review notes out of the artifact unless they serve a real purpose.
 
 When both skills apply, reuse the experiential intention from design-intention and share verification findings. Do not repeat an audit or reopen settled design decisions without a concrete reason.

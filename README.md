@@ -6,6 +6,8 @@ Design should produce a particular experience. Its details should reward attenti
 
 **Every design decision must have a reason, an intention, and a function.** This is a Bauhaus-informed, purpose-led approach: form and behavior follow the intended contribution, with art, craft, and technology working together. Function includes practical use, communication, beauty, emotion, narrative, and play. This is a design method, not a requirement for minimalism or a particular aesthetic.
 
+**Every interaction must have feedback, or a specific, explicitly stated reason for its absence.** Feedback can be subtle or spectacular, but must communicate something real or intentionally expressive and obey the experience's logic. Seek surprising, unusually rich behavior without cramming the interface: depth is revealed through interaction and exploration, not a pile of always-visible effects.
+
 An experience has continuity: things that are meant to persist keep their identity, actions have reasons, and every supported transition deserves the same care as the default state. These skills turn that philosophy into design decisions, implementation rules, and observable verification criteria. They are portable across projects, media, and frameworks; no particular visual style, animation, or feature is mandatory.
 
 ## Skills
@@ -64,7 +66,7 @@ For manual installations, pull the repository and replace the installed copies a
 - Apply `attention-to-detail` to refine interactions, transitions, edge cases, and discoverable details.
 - Apply both when designing or refining an experience that should feel deliberately authored and reward exploration.
 
-For complex work, each skill includes a focused reference: [Intent in action](skills/design-intention/references/intent-in-action.md) and [Continuity and verification](skills/attention-to-detail/references/continuity-and-verification.md). The examples illustrate transferable reasoning and regression checks, not a feature checklist. A successful build alone is not evidence that an interaction feels coherent.
+For complex work, each skill includes a focused reference: [Intent in action](skills/design-intention/references/intent-in-action.md) and [Continuity and verification](skills/attention-to-detail/references/continuity-and-verification.md). The examples illustrate transferable reasoning and regression checks, not a feature checklist. See [Feedback and surprise coverage](skills/attention-to-detail/references/feedback-and-surprise.md) for the universal feedback audit, deliberate omissions, layered discovery, and runtime checks. A successful build alone is not evidence that an interaction feels coherent.
 
 ## Contributing
 

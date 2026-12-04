@@ -44,6 +44,12 @@ For a consequential choice, record a compact chain: context or reason → intend
 
 These are illustrative, not a mandatory feature list. Aesthetic and expressive decisions can be evaluated through direct inspection and coherence with the brief; do not claim measured audience effects without evidence.
 
+### Feedback as an expression of intention
+
+For each interaction, identify the intended information or feeling, what perceptible response communicates it, and how that response follows the entity's rules and current state. If an interaction has no feedback, record the specific reason. A functional response can be the feedback itself; do not add gratuitous effects.
+
+For expressive work, consider a quiet baseline, contextual responses revealed in ordinary use, richer behavior during sustained interaction, and unexpected discoveries through curiosity. These are possible depths of one coherent experience, not mandatory levels or a separate menu of features. Evaluate whether a discovery belongs to the particular subject, follows its rules, and leaves the ordinary task clear.
+
 ## 3. Review the concept before treating symptoms
 
 Ask what the person believes exists, what changed, why it changed, and how they know. Inspect sequences, not just screens. If the result breaks the intended logic, consider whether shared state, layout, lifecycle, or the creative concept itself needs adjustment before adding local patches.

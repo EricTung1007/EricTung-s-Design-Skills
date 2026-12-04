@@ -22,6 +22,8 @@ Use a working table with these fields:
 
 Replace these illustrative rows with real transitions. Include direct entry, reverse directions, rapid switches, repeated activation, input during motion, cancellation, route change, errors, and relevant device events. For unavailable transitions, verify that the interaction is safely rejected or redirected where appropriate.
 
+For each affected edge and overlapping interaction, inspect the actual response to input, progress, result, and cancellation or rejection as applicable. Pair this map with [Feedback and surprise coverage](feedback-and-surprise.md). The same event may have one integrated response; record its deliberate omissions rather than requiring a separate effect for every phase.
+
 ## 3. Inspect runtime evidence
 
 - Establish the expected visual or behavioral tolerance before testing. Use meaningful geometry/velocity tolerances for the actual scale and frame rate; do not impose arbitrary universal pixel or millisecond budgets.
