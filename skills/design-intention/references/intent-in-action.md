@@ -2,6 +2,8 @@
 
 Use for consequential creative direction, interaction concepts, redesign, or review of a recurring conceptual defect. Derive design from the actual brief; the following are reasoning examples, not reusable aesthetics or feature requirements.
 
+For substantial expressive work, use [Generative craft](generative-craft.md) to derive multiple native behaviors and compare coherent design directions before committing to an implementation.
+
 ## 1. A compact intention contract
 
 Write a short working statement in the project's vocabulary:
