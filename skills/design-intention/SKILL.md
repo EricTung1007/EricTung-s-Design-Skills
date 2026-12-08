@@ -62,6 +62,19 @@ Before choosing consequential interactions, identify what the artifact claims to
 
 For a significant interaction concept or redesign, use [Intent in action](references/intent-in-action.md) to turn this logic into observable acceptance criteria. These are working design decisions, not an additional user-facing deliverable unless requested.
 
+### Generative design grammar (required for substantial expressive work)
+
+Set a high bar: a distinctive, immediately perceptible intention, followed by repeated, meaningful surprises without a crowded surface. Do not start by collecting effects.
+
+- Extract the actual subject's distinctive physical, semantic, cultural, functional, spatial, material, and temporal properties. A governing idea may be an information structure, process, relationship, material, rhythm, or entity; no central object or metaphor is mandatory.
+- Derive several native behaviors from the most fertile properties using **property → rule → trigger → observable response → experiential contribution**. Consider ordinary actions, continuous variations, transformations, encounters with other rules, and deeper discovery. Compare genuinely different expressions before choosing the strongest coherent concept.
+- Establish a small set of generative rules for visual form, movement, space, state, feedback, and time. Reuse them to generate many related behaviors instead of inventing a new visual effect for every feature. Extend the rules only for an experiential reason.
+- Compose a strong first encounter, then reveal depth through use rather than displaying every capability or surprise at once. The ordinary experience must remain clear and excellent even if no hidden detail is discovered.
+- Apply predictive coherence: after a person learns one rule, related behavior should be understandable in retrospect and often reasonably inferable. Surprise comes from discovering an implication they had not considered, not from arbitrary inconsistency.
+- Deliberately decide where interaction belongs and where stillness or passivity serves the intended experience. Do not leave a promising surface, gesture, state, or transition unresponsive through oversight. Provide perceptible visual feedback by default for supported interactions; justify any deliberate absence of interaction or visual feedback in context. Do not imply affordances that do not exist.
+
+For consequential expressive design, read [Generative craft](references/generative-craft.md) and apply it to actual choices and implementation. For narrow fixes, use only the affected rules. Do not substitute planning documents for the requested result.
+
 ### 3. Derive an authored design language
 
 Translate the intention into a coherent set of decisions about hierarchy, composition, rhythm, typography, color, material, language, imagery, interaction, timing, motion, sound, and treatment of states, as applicable. Start with what this experience requires, not with a familiar template or component library showcase.
@@ -116,6 +129,8 @@ For review-only work, identify concrete mismatches between intention and executi
 ## Creative autonomy
 
 Take responsibility for consequential creative choices within the brief. Develop a distinctive, coherent experience rather than waiting for the user to specify every detail. Propose or implement relevant refinements when they deepen the intention. Do not introduce unrelated requirements, change the established decision criteria, or turn a narrow fix into a redesign. An ambitious or unconventional choice is appropriate when it makes the experience more itself.
+
+For substantial expressive work, a polished but interchangeable design, one impressive effect surrounded by generic behavior, or a collection of unrelated surprises does not meet the intended standard. The result must communicate its distinctive intention and reward attention repeatedly without crowding ordinary use.
 
 ## Completion check
 
