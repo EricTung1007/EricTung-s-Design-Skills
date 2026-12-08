@@ -18,6 +18,15 @@ High craftsmanship does not require high interface density. A simple-looking sur
 - Keep essential functions legible, dependable, accessible, and safe. Preserve primary tasks, consent, critical status, and understandable errors. Do not introduce unnecessary data collection, permissions, or unrelated dependencies for polish.
 - Respect serious, safety-critical, regulated, or time-critical contexts. Richness there can mean exceptional precision, clarity, responsive feedback, and recovery rather than playful distraction. Use the medium's strengths; do not invent motion for a static artifact.
 
+## Deliberate interaction and visual feedback (mandatory)
+
+Treat the interaction potential of the entire affected experience as a design responsibility, including seemingly passive surfaces, content, boundaries, ordinary controls, secondary states, and environmental changes. Investigate what a person could naturally try and whether a meaningful response would deepen the experience. Do not assume that a surface must be interactive just because it is visible.
+
+- Every meaningful candidate interaction must either have an intentional behavior or a deliberate, context-specific reason to remain non-interactive. A passive background, reading surface, disabled control, or resting actor can be correct when it protects attention, legibility, safety, spatial logic, or the intended division of control. Group equivalent decisions by a shared rule; do not create an exhaustive pixel-by-pixel inventory.
+- For every supported interaction, **give the user perceptible, purposeful visual feedback by default**. Reward input generously and precisely: use direct movement, changes of material, typography, light, geometry, content, status, or other responses belonging to the design. Visual feedback can be quiet and local; richness does not require spectacle or extra visible controls.
+- A native or direct visual result counts. Additional effects should improve the experience, not duplicate the signal. If visual feedback is intentionally absent, record the specific reason and provide appropriate alternative feedback where required. Maintain accessibility and honor reduced motion; sound or haptics can complement visual responses.
+- Do not invent misleading affordances or force an interaction onto an intentionally passive element. Verify the actual event target and applicable state before judging a missing response. Input redirected to another entity can be a deliberate, coherent design.
+
 ## Universal interaction feedback (mandatory)
 
 **Every interaction must have perceptible, intentional feedback.** Treat any interaction without feedback as a defect unless its omission has a specific, explicitly stated reason. This is a coverage requirement for every supported interaction in the affected scope, not a suggestion to add a few microinteractions.
@@ -93,6 +102,12 @@ For substantial interactive work or a continuity defect, read [Continuity and ve
 
 **Depth in motion.** Inspect approaches, contact, release, rest, and aftermath, not just the central effect. Consider the material, geometry, timing, direction, velocity, constraints, and reaction of related elements when they matter. Keep all relevant representations consistent with the implied rules. Favor immediate acknowledgment and purposeful motion; deliberate delays are justified only by the experience or real work. A convincing stylized effect need not simulate everything.
 
+### Interaction composition and multi-scale craft
+
+For substantial expressive work, use [Interaction composition and craft pass](references/interaction-composition.md). Generate possibilities by combining existing entities, actions, states, and environmental rules. Ask what should respond, what should remain independent, and how feedback should be coordinated. Implement strong, coherent combinations within scope rather than merely listing them. Never couple unrelated features by default.
+
+Inspect optical/material details, momentary feedback, continuous manipulation, scene transitions, whole-experience relationships, and repeat visits where relevant. A spectacular signature feature does not excuse generic surrounding behavior. Seek high density of meaningful responses per existing surface, not high density of simultaneously visible elements.
+
 ### 5. Create surprising depth without crowding the experience
 
 Aim for an exceptional density of discoveries and expressive responses within the intended scope. Make people repeatedly encounter details they did not expect a designer to have considered. Do not confuse a calm first impression with shallow behavior. For expressive work, actively search for substantially more meaningful possibilities than the obvious interaction set; implement the strongest coherent ideas, including ambitious ones when justified. A conventional hover effect alone is not evidence of this depth.
@@ -141,6 +156,10 @@ As applicable, check:
 For meaningful stateful changes, enumerate reachable directed transitions of the affected subsystem and exercise each supported direction, including non-default entry points, overlaps, interruption and recovery. Check actual intermediate frames and timing, not only final screenshots or eventual assertions. Use focused automated checks for identity, geometry, progress, input and cleanup invariants where feasible, plus visual/runtime inspection for perceptual behavior. Record which paths and environments were actually tested and any omitted paths with reasons. Reproduce a reported defect before fixing it when possible, then verify the exact reproduction and its relevant siblings. Do not report a whole transition system as verified when only a subset was exercised.
 
 Do not claim runtime functionality, compatibility, physical accuracy, or experiential quality from compilation alone. Use focused regression checks for changes likely to break again. If direct verification is unavailable, identify the gap instead of declaring success.
+
+### 9. Iterate beyond the first acceptable result
+
+For substantial expressive implementation, execute a creative pass and a craft pass. After the core concept works, experience the actual result as a first-time visitor, ordinary repeat user, and curious explorer where applicable. Identify remaining generic behavior, missed interaction opportunities, weak visual feedback, unearned effects, neglected details, and crowding. Implement the strongest worthwhile refinements and inspect again. Continue while concrete in-scope improvements materially deepen the experience; do not prescribe a fixed feature count or endless iteration. A narrow fix requires only proportionate related checks.
 
 ## Stop condition
 
