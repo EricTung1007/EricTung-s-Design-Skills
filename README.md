@@ -72,6 +72,10 @@ For manual installations, pull the repository and replace the installed copies a
 
 For complex work, the core skills include focused references: [Intent in action](skills/design-intention/references/intent-in-action.md) and [Continuity and verification](skills/attention-to-detail/references/continuity-and-verification.md). The examples illustrate transferable reasoning and regression checks, not a feature checklist. See [Feedback and surprise coverage](skills/attention-to-detail/references/feedback-and-surprise.md) for the universal feedback audit, deliberate omissions, layered discovery, and runtime checks. A successful build alone is not evidence that an interaction feels coherent.
 
+## Delivery standard
+
+The skills apply before and during implementation, not just to post-delivery audits. Substantial expressive work uses an intention gate, a working proof of the defining behavior, incremental integration checks, and a pre-delivery self-review/correction loop. A failed review, failed required checks, or missing essential visual/runtime evidence prevents a claim of completion; incomplete work may remain on a working branch for testing. See [Pre-delivery quality gates](skills/attention-to-detail/references/pre-delivery-quality-gates.md). Narrow tasks use proportionate checks and audit-only requests do not authorize changes.
+
 ## Evaluation
 
 See the [evaluation protocol](evals/README.md) for comparable skill-on/skill-off tasks and an evidence-based rubric. The protocol is not a claim of measured performance.

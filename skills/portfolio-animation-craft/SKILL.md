@@ -9,6 +9,12 @@ Make movement feel deliberately authored. Motion should reveal relationships, re
 
 This skill applies to any interactive product, website, application, game, visualization, or installation. It prescribes no motif, object, aesthetic, renderer, framework, physical model, duration, or feature. The installation name is retained for compatibility. Project-specific behavior belongs in the project's own design and transition contracts. Use design-intention and attention-to-detail when available; share the same intent, entity inventory, feedback coverage, and verification evidence.
 
+## Mandatory motion quality gates
+
+Use this skill before and during implementation, not only after a user requests an audit. For substantial motion work, first establish the intended behavior, relevant state ownership, and observable motion acceptance conditions. Prove the highest-risk transformation or interaction in a working slice in the actual medium where possible before expanding it. Preserve existing successful behavior.
+
+Inspect and correct intermediate states, timing, geometry, input delivery, interruptions, reverse paths, responsive variations, and cleanup during implementation. A visually attractive endpoint or passing build does not validate a motion system. Do not ship a nominal implementation that fails its own motion contract. Fix and retest material failures within the same authorized task when feasible. Keep incomplete or unverified work clearly marked and staged; do not mark ready or merge/release a completed change while material motion defects or essential verification gaps remain. Never bypass required checks. For audit-only requests, report evidence without unauthorized changes.
+
 ## 1. Establish the motion contract
 
 Before changing or judging motion, inspect the actual experience, user brief, design documentation, architecture, state ownership, styling, event dispatch, and relevant regression tests. Trace what a person can actually do and what the renderer actually displays. Read the connected code paths, not just a handler or component in isolation.
@@ -91,4 +97,4 @@ Record intentional hard cuts, non-interactive states, feedback omissions, and me
 - Is the experience unusually well crafted where the brief calls for it, without compromising ordinary use?
 - Are findings and completion claims supported by actual evidence, with limitations explicitly reported?
 
-Stop when the affected experience meets these requirements and further changes would not materially improve its intended quality.
+Stop as complete only when the applicable motion quality gates and completion checks pass and further changes would not materially improve the intended quality. If verification or correction is genuinely blocked, report the specific incomplete state and evidence instead of claiming acceptance.

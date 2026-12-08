@@ -35,6 +35,17 @@ Derive form and behavior from these three considerations, including what is omit
 - Do not treat any style, technology, motif, layout, or interaction pattern as inherently good or bad. Judge its fit with the specific experience. Respect accessibility, usability, safety, and technical constraints.
 - Match the depth of this process to the requested scope. A small correction does not require a new creative direction.
 
+## Mandatory concept gate before implementation
+
+Use this skill before and throughout design and implementation, not as a retrospective audit. In an implementation task, self-review and correction are part of the requested work; the user must not have to ask for them again. For substantial expressive work:
+
+- Establish the brief, distinctive subject-derived design grammar, ordinary journey, and intended exploratory behavior before committing to a broad implementation. Explore materially different concepts or mechanisms, not merely variations in styling. Reject generic or incoherent directions internally.
+- Define observable acceptance conditions for the actual first encounter, cross-view coherence, generous visual feedback, deliberate passivity, and surprising depth without crowding. Do not infer success from a concept name, explanation, or a signature effect alone.
+- Validate the highest-risk idea through a small integrated, working slice in the real medium before spreading it across the experience. The slice must demonstrate its defining behavior, relevant ordinary content, and at least one meaningful interaction or state combination where applicable. Inspect whether it actually expresses the intention; revise the concept or implementation if it does not. A prototype is a learning instrument, not a completed delivery.
+- Carry the same rules into every relevant surface and interaction; do not let the first screen become a showcase attached to generic inner pages. Compare the whole experience against the accepted direction before completion.
+
+Take creative decisions autonomously within an authorized brief; do not turn internal gates into repeated requests for user approval. For a narrow correction, use the equivalent focused check without expanding the scope. If only an audit or concept exploration is requested, deliver that work rather than making unauthorized implementation changes.
+
 ## Method
 
 ### 1. Establish the experiential intention before designing
@@ -146,6 +157,6 @@ For substantial expressive work, a polished but interchangeable design, one impr
 - Have missing expressive opportunities as well as distracting elements been addressed within scope?
 - Have relevant functional claims been verified, and are unverified experiential judgments and other limitations explicit?
 
-Stop when the requested experience is realized to an appropriate standard and further work would not materially improve it. Do not stop merely because the artifact is attractive, functional, or structurally complete.
+Pass the applicable completion checks before representing implementation as complete. If an internal review finds material design failures, correct them and re-inspect during the same authorized task while feasible; a list of known defects is not completion. If an essential check cannot be performed or a material failure remains, label the result incomplete or a prototype and identify the blocker. Do not stop merely because the artifact is attractive, functional, or structurally complete.
 
 When motion is central to the intended experience, use `portfolio-animation-craft` if available to carry the established logic into animation implementation. Derive project-specific motion rules from the project's own intention and interaction contracts; the skill prescribes no aesthetic or feature set. Share the intention and acceptance criteria with the craft pass.
