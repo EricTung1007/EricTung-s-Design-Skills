@@ -150,4 +150,4 @@ Stop when the intended level of craft is achieved, meaningful defects are resolv
 
 When both skills apply, reuse the experiential intention from design-intention and share verification findings. Do not repeat an audit or reopen settled design decisions without a concrete reason.
 
-For motion-intensive portfolios or animation defects, use `portfolio-animation-craft` if available for specialized motion, layer synchronization, and project-specific rules. Reuse the same transition map and verification evidence; do not impose Eric's portfolio motifs on other projects.
+For motion-intensive experiences or animation defects, use `portfolio-animation-craft` if available for perceptual continuity, motion ownership, choreography, and layer synchronization. Reuse the same transition map and verification evidence; derive behavior from the actual project's intent and supported interaction paths.

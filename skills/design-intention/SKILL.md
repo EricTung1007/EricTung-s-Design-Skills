@@ -133,4 +133,4 @@ Take responsibility for consequential creative choices within the brief. Develop
 
 Stop when the requested experience is realized to an appropriate standard and further work would not materially improve it. Do not stop merely because the artifact is attractive, functional, or structurally complete.
 
-When motion is central to the intended experience, use `portfolio-animation-craft` if available to carry the established logic into animation implementation. Its project-specific rules are examples outside Eric's portfolio, not a prescribed aesthetic or feature set. Share the intention and acceptance criteria with the craft pass.
+When motion is central to the intended experience, use `portfolio-animation-craft` if available to carry the established logic into animation implementation. Derive project-specific motion rules from the project's own intention and interaction contracts; the skill prescribes no aesthetic or feature set. Share the intention and acceptance criteria with the craft pass.

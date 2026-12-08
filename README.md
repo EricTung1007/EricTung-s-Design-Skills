@@ -16,9 +16,9 @@ An experience has continuity: things that are meant to persist keep their identi
 | --- | --- |
 | [design-intention](skills/design-intention/SKILL.md) | Establish the intended experience, internal logic, purposeful behavior, and coherent design decisions. |
 | [attention-to-detail](skills/attention-to-detail/SKILL.md) | Pursue unusually detailed craftsmanship, persistent identity, causal and interruptible transitions, responsive behavior, and discoverable depth. |
-| [portfolio-animation-craft](skills/portfolio-animation-craft/SKILL.md) | Apply specialized motion, layer synchronization, interruption, and responsive animation rules, including Eric's portfolio-specific invariants. |
+| [portfolio-animation-craft](skills/portfolio-animation-craft/SKILL.md) | Apply purposeful motion, perceptual continuity, input ownership, choreography, and responsive animation across interactive experiences. |
 
-Use each skill independently, or use `design-intention` to establish the experiential direction and `attention-to-detail` to refine its execution. Add `portfolio-animation-craft` when motion or state transitions require specialized treatment. The portfolio-specific rules apply only to Eric's portfolio or explicitly equivalent designs.
+Use each skill independently, or use `design-intention` to establish the experiential direction and `attention-to-detail` to refine its execution. Add `portfolio-animation-craft` when motion or state transitions require specialized treatment. The installation name is retained for compatibility; the skill applies to any interactive experience. Derive project-specific rules from that project's own intent and contracts.
 
 ## Installation
 

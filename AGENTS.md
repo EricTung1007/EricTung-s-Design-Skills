@@ -23,9 +23,9 @@ This repository contains three independent Agent Skills. If a user asks you to i
 | --- | --- | --- |
 | `design-intention` | `skills/design-intention/SKILL.md` | Establish or evaluate the intended experience and derive a coherent design. |
 | `attention-to-detail` | `skills/attention-to-detail/SKILL.md` | Refine craftsmanship, interactions, edge cases, and discoverable depth. |
-| `portfolio-animation-craft` | `skills/portfolio-animation-craft/SKILL.md` | Refine motion-intensive interactions, synchronized layers, interruption, and portfolio-specific animation behavior. |
+| `portfolio-animation-craft` | `skills/portfolio-animation-craft/SKILL.md` | Refine motion-intensive interactions, perceptual continuity, input ownership, synchronized layers, and interruption across interactive experiences. |
 
-When the core skills are relevant, use `design-intention` first to establish the direction, then use `attention-to-detail` to deepen execution. For motion-intensive work, also use `portfolio-animation-craft`; its Eric-specific rules apply only to his portfolio or explicitly equivalent designs. Share the intention, transition map, and verification evidence. Read the full applicable skill instructions rather than relying on these summaries. Load the relevant bundled references for substantial interaction or continuity work; each skill remains independently usable. Preserve the full skill directory on installation or update, including its references.
+When the core skills are relevant, use `design-intention` first to establish the direction, then use `attention-to-detail` to deepen execution. For motion-intensive work, also use `portfolio-animation-craft`; derive its applicable motion rules from the actual project's intent, interaction contracts, and evidence. Share the intention, transition map, and verification evidence. Read the full applicable skill instructions rather than relying on these summaries. Load the relevant bundled references for substantial interaction or continuity work; each skill remains independently usable. Preserve the full skill directory on installation or update, including its references.
 
 ## Maintenance
 
