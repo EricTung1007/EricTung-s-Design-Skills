@@ -72,6 +72,10 @@ For manual installations, pull the repository and replace the installed copies a
 
 For complex work, the core skills include focused references: [Intent in action](skills/design-intention/references/intent-in-action.md) and [Continuity and verification](skills/attention-to-detail/references/continuity-and-verification.md). The examples illustrate transferable reasoning and regression checks, not a feature checklist. See [Feedback and surprise coverage](skills/attention-to-detail/references/feedback-and-surprise.md) for the universal feedback audit, deliberate omissions, layered discovery, and runtime checks. A successful build alone is not evidence that an interaction feels coherent.
 
+## Evaluation
+
+See the [evaluation protocol](evals/README.md) for comparable skill-on/skill-off tasks and an evidence-based rubric. The protocol is not a claim of measured performance.
+
 ## Contributing
 
 Issues, examples, and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
