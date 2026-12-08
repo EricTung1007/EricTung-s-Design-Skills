@@ -132,3 +132,5 @@ Take responsibility for consequential creative choices within the brief. Develop
 - Have relevant functional claims been verified, and are unverified experiential judgments and other limitations explicit?
 
 Stop when the requested experience is realized to an appropriate standard and further work would not materially improve it. Do not stop merely because the artifact is attractive, functional, or structurally complete.
+
+When motion is central to the intended experience, use `portfolio-animation-craft` if available to carry the established logic into animation implementation. Its project-specific rules are examples outside Eric's portfolio, not a prescribed aesthetic or feature set. Share the intention and acceptance criteria with the craft pass.

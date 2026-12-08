@@ -1,6 +1,6 @@
 # EricTung-s-Design-Skills
 
-Two complementary agent skills for deliberate design, continuity, and exceptional craftsmanship.
+Three complementary agent skills for deliberate design, continuity, and exceptional craftsmanship.
 
 Design should produce a particular experience. Its details should reward attention and exploration, rather than merely make the surface look polished.
 
@@ -16,21 +16,22 @@ An experience has continuity: things that are meant to persist keep their identi
 | --- | --- |
 | [design-intention](skills/design-intention/SKILL.md) | Establish the intended experience, internal logic, purposeful behavior, and coherent design decisions. |
 | [attention-to-detail](skills/attention-to-detail/SKILL.md) | Pursue unusually detailed craftsmanship, persistent identity, causal and interruptible transitions, responsive behavior, and discoverable depth. |
+| [portfolio-animation-craft](skills/portfolio-animation-craft/SKILL.md) | Apply specialized motion, layer synchronization, interruption, and responsive animation rules, including Eric's portfolio-specific invariants. |
 
-Use either skill independently, or use `design-intention` to establish the experiential direction and `attention-to-detail` to refine its execution.
+Use each skill independently, or use `design-intention` to establish the experiential direction and `attention-to-detail` to refine its execution. Add `portfolio-animation-craft` when motion or state transitions require specialized treatment. The portfolio-specific rules apply only to Eric's portfolio or explicitly equivalent designs.
 
 ## Installation
 
-Install both with the [Skills CLI](https://github.com/vercel-labs/skills) (requires Node.js/npm):
+Install all three with the [Skills CLI](https://github.com/vercel-labs/skills) (requires Node.js/npm):
 
 ```sh
-npx skills add EricTung1007/EricTung-s-Design-Skills --skill design-intention --skill attention-to-detail
+npx skills add EricTung1007/EricTung-s-Design-Skills --skill design-intention --skill attention-to-detail --skill portfolio-animation-craft
 ```
 
-Select your agent when prompted. To install only one skill, specify only its name. For example, to install both globally for OpenCode:
+Select your agent when prompted. To install only one skill, specify only its name. For example, to install all three globally for OpenCode:
 
 ```sh
-npx skills add EricTung1007/EricTung-s-Design-Skills --skill design-intention --skill attention-to-detail -a opencode -g
+npx skills add EricTung1007/EricTung-s-Design-Skills --skill design-intention --skill attention-to-detail --skill portfolio-animation-craft -a opencode -g
 ```
 
 The CLI also supports Claude Code, Codex, Cursor, and other compatible agents. See its documentation for current agent identifiers and installation options.
@@ -40,7 +41,7 @@ The CLI also supports Claude Code, Codex, Cursor, and other compatible agents. S
 Give your agent this prompt:
 
 ```text
-Install both skills from https://github.com/EricTung1007/EricTung-s-Design-Skills.
+Install all three skills from https://github.com/EricTung1007/EricTung-s-Design-Skills.
 Read AGENTS.md and follow its installation and verification instructions.
 ```
 
@@ -55,7 +56,7 @@ Clone the repository and copy the selected skill directories from `skills/` into
 If installed via the Skills CLI, run:
 
 ```sh
-npx skills update design-intention attention-to-detail
+npx skills update design-intention attention-to-detail portfolio-animation-craft
 ```
 
 For manual installations, pull the repository and replace the installed copies after reviewing local changes.
@@ -64,9 +65,10 @@ For manual installations, pull the repository and replace the installed copies a
 
 - Apply `design-intention` before choosing the visual and behavioral direction for a new experience.
 - Apply `attention-to-detail` to refine interactions, transitions, edge cases, and discoverable details.
-- Apply both when designing or refining an experience that should feel deliberately authored and reward exploration.
+- Apply the two core skills when designing or refining an experience that should feel deliberately authored and reward exploration.
+- Apply `portfolio-animation-craft` for motion-intensive work, using the same intention, transition map, and verification evidence rather than duplicating audits.
 
-For complex work, each skill includes a focused reference: [Intent in action](skills/design-intention/references/intent-in-action.md) and [Continuity and verification](skills/attention-to-detail/references/continuity-and-verification.md). The examples illustrate transferable reasoning and regression checks, not a feature checklist. See [Feedback and surprise coverage](skills/attention-to-detail/references/feedback-and-surprise.md) for the universal feedback audit, deliberate omissions, layered discovery, and runtime checks. A successful build alone is not evidence that an interaction feels coherent.
+For complex work, the core skills include focused references: [Intent in action](skills/design-intention/references/intent-in-action.md) and [Continuity and verification](skills/attention-to-detail/references/continuity-and-verification.md). The examples illustrate transferable reasoning and regression checks, not a feature checklist. See [Feedback and surprise coverage](skills/attention-to-detail/references/feedback-and-surprise.md) for the universal feedback audit, deliberate omissions, layered discovery, and runtime checks. A successful build alone is not evidence that an interaction feels coherent.
 
 ## Contributing
 

@@ -1,6 +1,6 @@
 # Agent installation guide
 
-This repository contains two independent Agent Skills. If a user asks you to install EricTung's Design Skills, install both unless they select one.
+This repository contains three independent Agent Skills. If a user asks you to install EricTung's Design Skills, install all three unless they select specific skills.
 
 ## Installation procedure
 
@@ -9,7 +9,7 @@ This repository contains two independent Agent Skills. If a user asks you to ins
 3. If the Skills CLI is available and permitted, use it. For a non-interactive installation, substitute the actual supported agent identifier for `AGENT_ID`:
 
    ```sh
-   npx skills add EricTung1007/EricTung-s-Design-Skills --skill design-intention --skill attention-to-detail -a AGENT_ID -y
+   npx skills add EricTung1007/EricTung-s-Design-Skills --skill design-intention --skill attention-to-detail --skill portfolio-animation-craft -a AGENT_ID -y
    ```
 
    Add `-g` for global scope. Examples of agent identifiers are `opencode` and `claude-code`. Do not run the placeholder literally. Respect the host's permission prompts and security policies.
@@ -23,11 +23,12 @@ This repository contains two independent Agent Skills. If a user asks you to ins
 | --- | --- | --- |
 | `design-intention` | `skills/design-intention/SKILL.md` | Establish or evaluate the intended experience and derive a coherent design. |
 | `attention-to-detail` | `skills/attention-to-detail/SKILL.md` | Refine craftsmanship, interactions, edge cases, and discoverable depth. |
+| `portfolio-animation-craft` | `skills/portfolio-animation-craft/SKILL.md` | Refine motion-intensive interactions, synchronized layers, interruption, and portfolio-specific animation behavior. |
 
-When both are relevant, use `design-intention` first to establish the direction, then use `attention-to-detail` to deepen execution. Read the full applicable skill instructions rather than relying on these summaries. Load the relevant bundled references for substantial interaction or continuity work; each skill remains independently usable. Preserve the full skill directory on installation or update, including its references.
+When the core skills are relevant, use `design-intention` first to establish the direction, then use `attention-to-detail` to deepen execution. For motion-intensive work, also use `portfolio-animation-craft`; its Eric-specific rules apply only to his portfolio or explicitly equivalent designs. Share the intention, transition map, and verification evidence. Read the full applicable skill instructions rather than relying on these summaries. Load the relevant bundled references for substantial interaction or continuity work; each skill remains independently usable. Preserve the full skill directory on installation or update, including its references.
 
 ## Maintenance
 
-For CLI installations, use `npx skills check` to check for updates and `npx skills update design-intention attention-to-detail` to update the selected skills. Match the existing installation scope and review conflicts with local changes. For manual installations, retrieve the current upstream files and compare them with the installed copies before replacement.
+For CLI installations, use `npx skills check` to check for updates and `npx skills update design-intention attention-to-detail portfolio-animation-craft` to update the selected skills. Match the existing installation scope and review conflicts with local changes. For manual installations, retrieve the current upstream files and compare them with the installed copies before replacement.
 
 When contributing changes to this repository, follow [CONTRIBUTING.md](CONTRIBUTING.md). Keep each skill independently installable. Preserve its front matter, and report the actual validation performed.
