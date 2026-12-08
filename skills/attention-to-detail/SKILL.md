@@ -48,6 +48,18 @@ Apply these wherever the intended experience implies them. They are acceptance c
 - Make every refinement earn its place through a reason, intended experience, and observable contribution. Functional, expressive, aesthetic, narrative, and playful contributions are valid. Do not equate quality with feature count, decoration, or minimalism.
 - Be proactive: inspect adjacent behavior for the same root problem and fix in-scope instances. Do not require the user to report each direction, viewport, or interruption separately. Protect unrelated behavior and the established character of the work.
 
+## Mandatory implementation and delivery gates
+
+Use this skill during implementation as well as before delivery. For substantial expressive work, follow [Pre-delivery quality gates](references/pre-delivery-quality-gates.md). The agent owns the creative, engineering, review, correction, and verification loop within the authorized scope. A later request to self-audit must not be required to discover or correct material failures that could have been found before delivery.
+
+- Before broad changes, prove the distinctive behavior in a working slice where practical; inspect it in the actual medium. Establish acceptance conditions, preserve existing good behavior, and trace affected dependencies and tests.
+- During implementation, review each coherent increment against the intention, interaction coverage, and relevant integration contracts. Run appropriate targeted tests; check related states, not just the newly edited component. Catch runtime errors and structural assumptions before building more on top of them.
+- Before delivery, inspect the whole affected experience, including actual first encounter, ordinary and exploratory journeys, relevant viewport/input variants, intermediate frames, interruption and return. Confirm purposeful visual feedback for supported actions and reasons for deliberately passive states. Reject known material failures in intention, depth, continuity, or usability.
+- If a gate fails, fix the cause, re-run affected checks, and re-inspect within the same task when feasible. Do not knowingly deliver a failed review as a completed design, lower the creative standard to achieve a pass, or replace meaningful interaction with silence merely because it is easier to implement.
+- Draft work and working-branch commits may be used to obtain review or CI evidence. Do not mark a change ready, merge, publish, or deploy a supposedly completed design with known material defects, failed required/relevant checks, pending required validation, or missing essential runtime/visual evidence. Respect explicit release authority and branch protection. If essential verification cannot be obtained, keep changes safely staged where possible and report the actual blocker and incomplete status. Do not invent evidence or claim a pass from an unrelated successful build or deployment.
+
+Adapt the gates to scope and available evidence; do not add ceremonial documentation, unnecessary infrastructure, or unrelated feature work. For audit-only requests, report findings without unauthorized fixes.
+
 ## Method
 
 ### 1. Inspect the experience at multiple scales
@@ -165,7 +177,7 @@ For substantial expressive implementation, execute a creative pass and a craft p
 
 Before finishing a substantial craft pass, revisit the result with the original intention in mind. Look specifically for remaining generic behavior, neglected states, shallow interactions, and opportunities for meaningful discoveries. Ask whether the experience genuinely rewards attention at multiple scales or merely looks polished. Implement worthwhile in-scope refinements when practical; do not stop at the first acceptable solution.
 
-Stop when the intended level of craft is achieved, meaningful defects are resolved, and further work would have little experiential benefit relative to its cost or exceed the brief. No fixed feature count is required; judge the richness, coherence, and quality of the actual result. Universal interaction feedback is a completion gate: do not declare the affected experience complete while any supported interaction lacks feedback without a stated, defensible reason. Deliver the result, material changes, and actual verification outcomes. Keep internal review notes out of the artifact unless they serve a real purpose.
+Stop as complete only when the applicable design, interaction, integration, and verification gates pass, meaningful defects are resolved, and further work would have little experiential benefit relative to its cost or exceed the brief. If a real blocker prevents completion, stop with an explicit incomplete status rather than transferring avoidable corrective work to the user. No fixed feature count is required; judge the richness, coherence, and quality of the actual result. Universal interaction feedback is a completion gate: do not declare the affected experience complete while any supported interaction lacks feedback without a stated, defensible reason. Deliver the result, material changes, and actual verification outcomes. Keep internal review notes out of the artifact unless they serve a real purpose.
 
 When both skills apply, reuse the experiential intention from design-intention and share verification findings. Do not repeat an audit or reopen settled design decisions without a concrete reason.
 
