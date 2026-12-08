@@ -29,6 +29,10 @@ When the core skills are relevant, use `design-intention` first to establish the
 
 For substantial expressive work, apply the generative design grammar and interaction composition references. The expected result is distinctive, deeply crafted, full of coherent surprises without crowding, and generous with purposeful visual feedback. Deliberately decide which plausible interactions to support or omit; preserve the project's own rules. For narrow revisions, apply only the relevant parts of the method. Do not mistake a passing build or a written rationale for demonstrated experience quality.
 
+## Execution and delivery discipline
+
+Apply the installed skills from the start of an authorized implementation task. Establish the intention and acceptance conditions, validate the risky behavior in a working slice where practical, implement and inspect coherent increments, self-review, correct, and verify before delivery. Internal prototypes may fail; failed prototypes are not completed results. Use the attention-to-detail [pre-delivery quality gates](skills/attention-to-detail/references/pre-delivery-quality-gates.md) when available. Do not mark ready, merge, publish, or deploy a supposedly completed change with known material defects or missing/failed essential validation. Stage incomplete work safely and identify genuine blockers; do not ask the user to initiate routine self-audits or approve every creative decision. Match the process to the requested scope; audit-only tasks remain read-only unless implementation is authorized.
+
 ## Maintenance
 
 For CLI installations, use `npx skills check` to check for updates and `npx skills update design-intention attention-to-detail portfolio-animation-craft` to update the selected skills. Match the existing installation scope and review conflicts with local changes. For manual installations, retrieve the current upstream files and compare them with the installed copies before replacement.
