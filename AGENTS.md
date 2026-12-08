@@ -27,6 +27,8 @@ This repository contains three independent Agent Skills. If a user asks you to i
 
 When the core skills are relevant, use `design-intention` first to establish the direction, then use `attention-to-detail` to deepen execution. For motion-intensive work, also use `portfolio-animation-craft`; derive its applicable motion rules from the actual project's intent, interaction contracts, and evidence. Share the intention, transition map, and verification evidence. Read the full applicable skill instructions rather than relying on these summaries. Load the relevant bundled references for substantial interaction or continuity work; each skill remains independently usable. Preserve the full skill directory on installation or update, including its references.
 
+For substantial expressive work, apply the generative design grammar and interaction composition references. The expected result is distinctive, deeply crafted, full of coherent surprises without crowding, and generous with purposeful visual feedback. Deliberately decide which plausible interactions to support or omit; preserve the project's own rules. For narrow revisions, apply only the relevant parts of the method. Do not mistake a passing build or a written rationale for demonstrated experience quality.
+
 ## Maintenance
 
 For CLI installations, use `npx skills check` to check for updates and `npx skills update design-intention attention-to-detail portfolio-animation-craft` to update the selected skills. Match the existing installation scope and review conflicts with local changes. For manual installations, retrieve the current upstream files and compare them with the installed copies before replacement.

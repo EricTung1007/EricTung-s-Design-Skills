@@ -10,6 +10,8 @@ Design should produce a particular experience. Its details should reward attenti
 
 An experience has continuity: things that are meant to persist keep their identity, actions have reasons, and every supported transition deserves the same care as the default state. These skills turn that philosophy into design decisions, implementation rules, and observable verification criteria. They are portable across projects, media, and frameworks; no particular visual style, animation, or feature is mandatory.
 
+For expressive work, the target is a strong design intention, exceptional attention to detail, and an experience full of surprises without being crammed with them. Derive a generative design grammar from the subject, compose meaningful interactions within existing surfaces, and iterate on the actual experience. Every meaningful decision to leave an element non-interactive should be deliberate; supported input receives purposeful visual feedback by default. Quiet and non-interactive states remain valid when they serve a specific intention.
+
 ## Skills
 
 | Skill | Purpose |
@@ -69,6 +71,10 @@ For manual installations, pull the repository and replace the installed copies a
 - Apply `portfolio-animation-craft` for motion-intensive work, using the same intention, transition map, and verification evidence rather than duplicating audits.
 
 For complex work, the core skills include focused references: [Intent in action](skills/design-intention/references/intent-in-action.md) and [Continuity and verification](skills/attention-to-detail/references/continuity-and-verification.md). The examples illustrate transferable reasoning and regression checks, not a feature checklist. See [Feedback and surprise coverage](skills/attention-to-detail/references/feedback-and-surprise.md) for the universal feedback audit, deliberate omissions, layered discovery, and runtime checks. A successful build alone is not evidence that an interaction feels coherent.
+
+## Evaluation
+
+See the [evaluation protocol](evals/README.md) for comparable skill-on/skill-off tasks and an evidence-based rubric. The protocol is not a claim of measured performance.
 
 ## Contributing
 

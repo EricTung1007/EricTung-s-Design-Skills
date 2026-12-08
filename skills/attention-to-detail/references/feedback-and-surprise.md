@@ -2,6 +2,8 @@
 
 Use for substantial interaction work, expressive design, and feedback audits. The requirement is universal feedback for every supported interaction within the affected scope. Use existing project artifacts and tests; do not create unnecessary documentation or instrumentation.
 
+Before inventorying supported actions, deliberately assess meaningful candidate interactions and passive surfaces. Keep non-interactive states when they serve a specific purpose; verify the actual input target. Visual feedback is the default for supported interactions, including direct changes in content, geometry, material, or state. For substantial expressive work, also use [Interaction composition and craft pass](interaction-composition.md).
+
 ## 1. Inventory interactions, not components
 
 A single element may accept multiple actions with different meanings. Enumerate supported interaction families and variations: approach or focus, press and release, tap or click, double activation, keyboard shortcuts, selection, typing and editing, scrolling, drag and drop, continuous gestures, navigation, loading, submission, cancellation, rejection, retry, repeated activation, hidden commands, and changes of environment that affect the experience. Include programmatic or assistive input where supported. Inspect non-default paths, state-dependent behavior, overlapping actions, and failed attempts.
