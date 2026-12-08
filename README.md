@@ -10,6 +10,8 @@ Design should produce a particular experience. Its details should reward attenti
 
 An experience has continuity: things that are meant to persist keep their identity, actions have reasons, and every supported transition deserves the same care as the default state. These skills turn that philosophy into design decisions, implementation rules, and observable verification criteria. They are portable across projects, media, and frameworks; no particular visual style, animation, or feature is mandatory.
 
+For expressive work, the target is a strong design intention, exceptional attention to detail, and an experience full of surprises without being crammed with them. Derive a generative design grammar from the subject, compose meaningful interactions within existing surfaces, and iterate on the actual experience. Every meaningful decision to leave an element non-interactive should be deliberate; supported input receives purposeful visual feedback by default. Quiet and non-interactive states remain valid when they serve a specific intention.
+
 ## Skills
 
 | Skill | Purpose |
