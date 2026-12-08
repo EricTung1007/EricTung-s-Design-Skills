@@ -38,6 +38,12 @@ Distinguish explicit requirements from inferred intentions and proposed improvem
 - If exit is conceptually the inverse of entry, reverse the same relationship and path. If exit has a different cause, design the appropriate path instead. Skipping should accelerate or resolve the actual transition; instantaneous changes are valid when intentional or required for access, safety, or reduced motion.
 - Keep independent interactions usable and important real status timely during decorative motion. Do not introduce unnecessary waiting, fake progress, or a blocking sequence that has no experiential purpose.
 
+## Behavioral grammar and composition
+
+For substantial motion work, derive a coherent behavioral vocabulary from the actual project's intention: how space, motion, material, state, feedback, and time relate. Reuse established rules across related features; do not apply a universal motion style or arbitrary fixed timing.
+
+Inspect meaningful combinations of supported inputs, state changes, entities, and environmental conditions. Determine whether their effects should compose, transfer ownership, remain independent, or be deliberately constrained. Look for native opportunities to deepen the experience through such combinations. Verify continuity and feedback when these behaviors overlap, including interrupted transitions and return paths. Never invent coupling merely to increase interaction count.
+
 ## 4. Choreograph pace and synchronize related layers
 
 - Establish a motion vocabulary appropriate to the work: characteristic speeds, durations, easing, acceleration, settling, and relationships among related transitions. Use consistent perceived pace where actions imply the same kind of movement; choose timing relative to distance, scale, input intensity, and meaning. Intentional contrast is valid. Do not impose one duration, curve, or speed on unrelated actions.
@@ -48,7 +54,7 @@ Distinguish explicit requirements from inferred intentions and proposed improvem
 
 ## 5. Make feedback truthful and respect interaction boundaries
 
-Every supported interaction must have perceptible, intentional feedback, or a specific documented reason for its absence. The manipulated object or native control state can itself provide sufficient feedback. Cover invitation, receipt, progress, outcome, rejection, cancellation, and recovery where applicable.
+Every supported interaction must have perceptible, intentional feedback, with a visual response by default, or a specific documented reason for its absence. Consider plausible interaction opportunities deliberately; preserve non-interactive states when their purpose warrants it. The manipulated object or native control state can itself provide sufficient feedback. Cover invitation, receipt, progress, outcome, rejection, cancellation, and recovery where applicable.
 
 - Determine the actual supported input in the current state before evaluating feedback. Inspect hit-testing, pointer events, inert or disabled state, keyboard focus, accessibility semantics, overlays, and event routing. A handler existing in source code does not prove that the interaction is reachable.
 - Do not advertise an unavailable action through a misleading cursor, label, animation, or accessibility affordance. An entity deliberately non-interactive in a particular state need not acknowledge gestures it does not invite or receive; verify that the intended input instead reaches its proper target.
