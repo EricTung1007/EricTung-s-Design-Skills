@@ -1,162 +1,87 @@
 ---
 name: design-intention
-description: "Derive coherent, deliberately authored experiences from the designer's intention: identify what people should perceive, feel, understand, and do; define the world's rules, meaningful entities, and behavioral motivations; make form, interactions, transitions, and details serve that intention. Use for creative direction, design or redesign, interaction concepts, design critique, or generic and incoherent experiences."
+description: "Legacy compatibility entry for the unified design-craft skill. Use design-craft for new installations; this entry preserves the core workflow for older installations."
 ---
 
-# Design Intention
+# Design Craft (legacy entry)
 
-Design an experience worth having. Establish what the designer wants a person to experience, then make the artifact produce that experience through its form, content, behavior, and details. A design should feel authored: its choices belong to this particular work and reinforce one another. An attractive collection of fashionable components is not sufficient.
+This name is retained for existing installations. The canonical skill is `design-craft`. If it is installed, use it and its bundled references as the single authoritative workflow; do not repeat this skill or run separate audits. Otherwise, use the self-contained core below. For substantial work, retrieve the canonical reference files through a trusted available source if permitted. Do not silently install or modify unrelated agent settings.
 
-The designer's intention is an experiential proposition, not merely a list of functional requirements, a visual style, or a rationale attached to decisions after implementation. It can be practical, emotional, intellectual, sensory, playful, narrative, or any deliberate combination. Use this method across products, interfaces, services, documents, and physical or digital experiences.
+Canonical source: https://github.com/EricTung1007/EricTung-s-Design-Skills/tree/main/skills/design-craft
 
-## Feedback and discovery are design decisions
+Make something worth experiencing. For expressive work, seek a striking first impression, a distinctive point of view, almost obsessive attention to detail, and a succession of meaningful surprises without a crowded surface. Give the user generous visual feedback. Every design decision has a reason, intention, and function; beauty, atmosphere, humor, play, and emotional resonance count as functions. Do not equate craft with minimalism, decoration, complexity, or feature count.
 
-Every interaction must have perceptible feedback unless its absence is a deliberate, explicitly justified design decision. Define what a person should understand or experience from each action: recognition of input, ongoing response, outcome, rejection, or recovery as applicable. A direct change in content, geometry, or state can be the response. Do not require an extra effect where the interaction itself already communicates the result.
+**Own the outcome.** A plan, commit, successful build, or audit is not the goal. For authorized implementation, keep creating, inspecting, correcting, and retesting while material in-scope failures remain and useful work is possible. A request to "audit yourself" during unfinished implementation is a quality gate, not a withdrawal of implementation authority. Explicit audit-only/read-only or standalone audit requests remain read-only. If genuinely blocked or directed to stop, report the concrete blocker and incomplete status. Do not promise later work.
 
-Design feedback as part of the experience's logic. Derive its form, intensity, timing, and continuity from the action, the entity involved, the current state, and the intended outcome. Preserve the user's mental model and meaningful object state. If no feedback is intended, name the specific interaction and reason; never leave an unexplained silence or suppress essential status and accessible feedback.
+## 1. Art direction before components
 
-For expressive experiences, aim for surprising richness in behavior without crowding the visible interface. Make the ordinary experience clear and dependable, then reward deeper exploration with responses that emerge from the work's own identity and rules. Design for the curious person's sense of discovery as well as the first-time user's clarity. A surprise must make sense in retrospect; random decoration, unrelated novelty, and mandatory gimmicks do not qualify. Prioritize and coordinate responses when multiple elements react, so the primary action remains legible.
+For substantial expressive visual work, follow [Visual direction](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/visual-direction.md). Start with actual content, subject, assets, existing strengths, audience, constraints, and the desired experience. Establish what the visitor should notice, feel, understand, do, and remember. Distinguish requirements, evidence, and creative choices. Never invent research, case evidence, or brand meaning.
 
-## Purpose-led design
+Inspect relevant high-quality visual references where available, including work outside UI design. Extract principles of composition, hierarchy, typography, material, scale, and rhythm, not a reference's signature layout. Use authentic assets or create appropriate original material when feasible.
 
-Every design decision must have a reason, an intention, and a function. Adopt the Bauhaus-informed relationship between form, purpose, craft, and technology as a method, not a prescribed visual style. Function includes practical use, communication, navigation, comprehension, emotion, narrative, humor, beauty, atmosphere, and discovery. A detail may legitimately serve more than one of these.
+Develop materially different visual hypotheses, not renamed concepts or palette variations. For substantial new directions, render at least three small alternatives with the same representative content and target dimensions when tools and scope permit. Compare them at the actual desktop/mobile sizes as applicable. A concept name, written explanation, or ASCII sketch is not visual proof. Discard weak candidates rather than perpetually decorating the same structure.
 
-- Reason: why this choice belongs here, given the subject, context, user, medium, or constraint.
-- Intention: what experience or outcome the designer wants this choice to produce.
-- Function: what the choice actually contributes or enables, and how that contribution can be observed or assessed.
+Compose the whole canvas first: visual focus, scale, silhouette, type, imagery, proportion, contrast, negative space, reading rhythm, and relationships. Art-direct the small details and ordinary views as well as the hero. Recompose for the medium; do not merely shrink desktop. Design resting states to be compelling even with animation muted. Inspect actual rendered output, without the explanatory rationale, against the brief and visual references. Judge the artifact, not its description.
 
-Derive form and behavior from these three considerations, including what is omitted. Apply them to layout, spacing, proportions, color, typography, material, copy, controls, feedback, interaction, timing, and motion. Do not invent a justification after picking a fashionable solution. Where a choice is arbitrary or interchangeable and adds no worthwhile contribution, remove, combine, or redesign it. Do not remove expressive details merely because they lack a utilitarian function. Coherence and aesthetic pleasure are real contributions; assess whether the actual result delivers them.
+Reject generic compositions, interchangeable motifs, weak hierarchy, repetitive content frames, and an impressive hero attached to ordinary inner views when they contradict the goal. Cards, grids, gradients, large type, and other techniques are not prohibited; they must earn their role. Do not replace an ordinary template with a fashionable but equally ordinary editorial layout. Prove the strongest direction through a small integrated working slice with real content, defining behavior, ordinary access, and a meaningful secondary state before broad implementation where practical.
 
-## Boundaries
+## 2. Generate a distinctive design grammar
 
-- Honor the user's brief, constraints, decision criteria, and established identity. Distinguish what the user or original designer explicitly intended from what the artifact suggests and what you propose. Do not invent research, user needs, brand meanings, or designer intentions.
-- Preserve successful behavior and identity unless the brief calls for change or evidence supports correction. Do not confuse a fresh design with an unrelated aesthetic.
-- Beauty, atmosphere, ornament, familiarity, humor, ambiguity, and emotional resonance are legitimate purposes. Not every element needs a utilitarian function. Richness and restraint are both valid when they serve the intended experience.
-- Do not treat any style, technology, motif, layout, or interaction pattern as inherently good or bad. Judge its fit with the specific experience. Respect accessibility, usability, safety, and technical constraints.
-- Match the depth of this process to the requested scope. A small correction does not require a new creative direction.
+For substantial expressive work, use [Generative craft](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/generative-craft.md). Extract the subject's physical, semantic, cultural, functional, spatial, and temporal properties. Derive native behavior:
 
-## Mandatory concept gate before implementation
+**property → governing rule → trigger → observable response → experiential contribution**
 
-Use this skill before and throughout design and implementation, not as a retrospective audit. In an implementation task, self-review and correction are part of the requested work; the user must not have to ask for them again. For substantial expressive work:
+Choose a few fertile rules that generate many related details. The organizing idea may be a relationship, material, process, information structure, rhythm, or entity. No central object or metaphor is mandatory. Define roles, states, identity, ownership, constraints, and what changes or persists. If something appears to act, give its behavior a coherent purpose; represent real processes faithfully.
 
-- Establish the brief, distinctive subject-derived design grammar, ordinary journey, and intended exploratory behavior before committing to a broad implementation. Explore materially different concepts or mechanisms, not merely variations in styling. Reject generic or incoherent directions internally.
-- Define observable acceptance conditions for the actual first encounter, cross-view coherence, generous visual feedback, deliberate passivity, and surprising depth without crowding. Do not infer success from a concept name, explanation, or a signature effect alone.
-- Validate the highest-risk idea through a small integrated, working slice in the real medium before spreading it across the experience. The slice must demonstrate its defining behavior, relevant ordinary content, and at least one meaningful interaction or state combination where applicable. Inspect whether it actually expresses the intention; revise the concept or implementation if it does not. A prototype is a learning instrument, not a completed delivery.
-- Carry the same rules into every relevant surface and interaction; do not let the first screen become a showcase attached to generic inner pages. Compare the whole experience against the accepted direction before completion.
+Ask what happens when rules, entities, inputs, and states meet. Explore meaningful combinations, alternative responses, sustained manipulation, unusual contexts, and hidden implications. Choose and implement the strongest coherent ideas rather than collecting effects. A good surprise is unexpected before discovery and understandable afterward. Preserve a clear, excellent ordinary experience; deeper behavior should emerge through use instead of occupying the interface permanently.
 
-Take creative decisions autonomously within an authorized brief; do not turn internal gates into repeated requests for user approval. For a narrow correction, use the equivalent focused check without expanding the scope. If only an audit or concept exploration is requested, deliver that work rather than making unauthorized implementation changes.
+Use the substitution test: could unrelated content and identity be inserted without changing the experience? Where distinctiveness matters, redesign the missing relationship. Use the removal test to distinguish valuable expression from filler; do not discard aesthetic or playful contributions merely because they are optional. For conceptual and state contracts, see [Intent in action](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/intent-in-action.md).
 
-## Method
+Carry the same grammar into navigation, content, inner views, controls, exceptional states, and return visits. Shared rules need not mean identical composition. A serious utility may express depth through precision and trustworthy state instead of play. Static media deserve equivalent care without invented digital interactions.
 
-### 1. Establish the experiential intention before designing
+## 3. Spoil the user with visual feedback
 
-Inspect the brief, actual artifact, existing identity, content, audience, context of use, and relevant references. When revising existing work, look for recurring choices, behavior, and cues that reveal its intended experience. When creating new work, act as the designer and formulate a concrete experiential proposition from the brief. Treat this as a design decision, not a claim about what the user already intended.
+Every meaningful candidate interaction is deliberately supported or deliberately omitted. Explore naturally plausible input across surfaces and states: approach, focus, press, release, hover, drag, scroll, continuous input, selection, keyboard/touch, repeated actions, hidden paths, pending, failure, interruption, recovery, and environment changes as relevant.
 
-Determine:
-- What should a person perceive, feel, understand, and be able to do? What should remain with them afterward?
-- What should the experience be like from the first encounter through use, exploration, completion, and return? Which moments deserve particular emphasis?
-- What character, atmosphere, attitude, or point of view should the work express? What should it deliberately avoid feeling like?
-- What properties of this specific subject, product, content, or audience make the experience distinctive?
-- Which functional needs, constraints, and established decisions must the experience respect? What observable qualities would indicate that the intention has been realized?
+**Every supported interaction receives perceptible, purposeful visual feedback by default.** Use movement, geometry, material, light, typography, content, emphasis, or native visual states in the design's own vocabulary. A direct visible result counts. Extra feedback must enrich rather than duplicate the signal. Cover invitation, receipt, progress, outcome, rejection, cancellation, and recovery where applicable. Never fake activity, progress, or success.
 
-Capture the intention in a short, specific working statement before choosing consequential forms or interactions. Replace vague adjectives such as premium, modern, immersive, or playful with descriptions of what the person would actually encounter and experience. Avoid writing a manifesto. Ask only about unresolved choices that materially change the outcome; resolve ordinary ambiguities from evidence and reasonable design judgment.
+For any deliberate absence of interaction or feedback, establish the specific condition and experiential reason. Protect reading, attention, spatial logic, essential status, accessibility, and recovery. Generic minimalism or implementation inconvenience is not a sufficient reason. Group equivalent cases; do not create pixel-by-pixel paperwork. Verify actual hit-testing, event delivery, focus, disabled/inert state, and overlays before judging a missing response. A dormant handler is not proof of a reachable action. A passive surface must not advertise a false affordance or intercept input meant elsewhere.
 
-### 2. Establish the experience's internal logic
+For expressive experiences, create unusual depth across ordinary visual responses, continuous gestures, contextual combinations, and discoveries. Do not burden ordinary tasks or reveal every surprise at once. No required feature quota. Use [Interaction composition and craft pass](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/interaction-composition.md) and [Feedback and surprise coverage](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/feedback-and-surprise.md) for substantial work.
 
-Before choosing consequential interactions, identify what the artifact claims to be and what its elements mean to a person. Establish only the rules that matter for this particular work; a conventional utility need not invent a fictional world.
+## 4. Make motion and details obey the same world
 
-- Identify the central experiential concept and the elements a person should recognize as persistent entities, temporary representations, controls, indicators, or independent actors. For each important entity, establish what it is, what it can do, what survives changes of context, and what may change it.
-- If a metaphor implies material, space, physical laws, chronology, agency, or causality, follow those implications through the relevant states. Ask what would happen in that world, not what transition is easiest to implement. Preserve the rules when the medium or representation changes. Explicitly choose any intentional exception and ensure it is understandable.
-- For anything presented as acting with purpose, determine its objective, current task, trigger, next action, and behavior when it has nothing to do. A transition should have a reason in the experience: a worker completes or pauses a task, an object moves to a destination, a view changes to serve a goal. Do not invent work or motivation for an element that is merely a status indicator.
-- Distinguish changing the view from changing the thing being viewed. If a person expects one object or process to persist, preserve its perceived identity and meaningful state across contexts. A change of style or representation should read as a transformation of the same entity when that is the intention.
-- Identify where attention belongs at each moment. Derive hierarchy, placement, choreography, pacing, and environmental response from that focus. If a central object or action has moved or shrunk without an experiential reason, reconsider the layout rather than decorating the resulting problem.
+Inspect optical details, edges, masks, glyphs, spacing, alignment, typography, image crops, material, lighting, hit regions, and content variants. Then inspect momentary feedback, continuous manipulation, scene transitions, whole-experience relationships, and time/repeat visits. A signature effect does not excuse generic or neglected surrounding behavior.
 
-For a significant interaction concept or redesign, use [Intent in action](references/intent-in-action.md) to turn this logic into observable acceptance criteria. These are working design decisions, not an additional user-facing deliverable unless requested.
+For motion and stateful transitions:
 
-### Generative design grammar (required for substantial expressive work)
+- Preserve the perceived identity and relevant live state of persistent entities across views, transforms, resizing, and changes of representation. Use the current rendered geometry, pose, progress, velocity, and appearance for handoffs. Do not reset, duplicate, teleport, or hide a discontinuity behind a fade. Different renderers are fine if identity is preserved.
+- Identify each animated property's owner or composition rule. Resolve interactions among direct input, inertia, navigation, real process updates, simulation, and ambient motion according to intended semantics. A timer alone does not justify overriding meaningful state. Input can legitimately transfer to another entity; respect purposeful stillness and actual interaction boundaries.
+- Retarget from the live rendered state, preserving meaningful velocity. Support reversal, repeated inputs, cancellation, focus loss, stale work, environmental changes, and recovery. Reverse a path when exit is its conceptual inverse. Instant changes are valid when intentional. Keep important status and independent tasks usable.
+- Establish consistent perceived pacing for related movement, based on distance, input, scale, and meaning. Do not impose one duration or physics model on unrelated actions. Inspect acceleration, settling, pauses, and intermediate frames, not just endpoints.
+- Coordinate geometry, material, lighting, clipping, labels, hit regions, audio, and callbacks that depict the same event using shared progress or equivalent coordination. Follow real geometry for parts, boundaries, and seams. Remove obsolete layers and hit regions on completion or cancellation. Depicted actors' movements should correspond to real roles, work, and targets.
+- Adapt actual geometry and interaction to viewport, orientation, language, input, zoom, and relevant system changes while preserving meaningful state and focus. Provide keyboard and touch equivalents where appropriate; honor reduced motion and accessible alternatives. Keep primary tasks, critical status, and consent accessible. Avoid unnecessary frame work, lag, resource leaks, and false feedback.
 
-Set a high bar: a distinctive, immediately perceptible intention, followed by repeated, meaningful surprises without a crowded surface. Do not start by collecting effects.
+Use [Motion craft](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/motion-craft.md) and [Continuity and verification](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/continuity-and-verification.md) for substantial motion work. These explain specialized reasoning, not a mandatory animation style.
 
-- Extract the actual subject's distinctive physical, semantic, cultural, functional, spatial, material, and temporal properties. A governing idea may be an information structure, process, relationship, material, rhythm, or entity; no central object or metaphor is mandatory.
-- Derive several native behaviors from the most fertile properties using **property → rule → trigger → observable response → experiential contribution**. Consider ordinary actions, continuous variations, transformations, encounters with other rules, and deeper discovery. Compare genuinely different expressions before choosing the strongest coherent concept.
-- Establish a small set of generative rules for visual form, movement, space, state, feedback, and time. Reuse them to generate many related behaviors instead of inventing a new visual effect for every feature. Extend the rules only for an experiential reason.
-- Compose a strong first encounter, then reveal depth through use rather than displaying every capability or surprise at once. The ordinary experience must remain clear and excellent even if no hidden detail is discovered.
-- Apply predictive coherence: after a person learns one rule, related behavior should be understandable in retrospect and often reasonably inferable. Surprise comes from discovering an implication they had not considered, not from arbitrary inconsistency.
-- Deliberately decide where interaction belongs and where stillness or passivity serves the intended experience. Do not leave a promising surface, gesture, state, or transition unresponsive through oversight. Provide perceptible visual feedback by default for supported interactions; justify any deliberate absence of interaction or visual feedback in context. Do not imply affordances that do not exist.
+## 5. Build, look, improve
 
-For consequential expressive design, read [Generative craft](references/generative-craft.md) and apply it to actual choices and implementation. For narrow fixes, use only the affected rules. Do not substitute planning documents for the requested result.
+Use the [Pre-delivery quality gates](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/pre-delivery-quality-gates.md) for substantial implementation. First prove the risky concept; then build coherent increments and test actual integrations. Trace consumers of changed state, structure, selectors, styling, and events. Preserve existing strengths and avoid unrelated refactors.
 
-### 3. Derive an authored design language
+Inspect actual output repeatedly: first-time arrival, ordinary repeat use, curious exploration, interruption, return, and relevant environments. For substantial creative work, explicitly set aside the written rationale and compare new rendered output against the original goal and visual references. Seek independent critique if available; never claim one occurred if it did not. If a concept fails repeatedly, change the underlying approach, not just spacing or animations.
 
-Translate the intention into a coherent set of decisions about hierarchy, composition, rhythm, typography, color, material, language, imagery, interaction, timing, motion, sound, and treatment of states, as applicable. Start with what this experience requires, not with a familiar template or component library showcase.
+Fix remaining generic behavior, weak visual hierarchy, overlooked details, unexpressed implications, unearned effects, insufficient feedback, crowding, and integration defects. Re-run relevant checks after changes. Do not respond to a failed internal review with a proposed next version or another request for permission. A real blocker can limit the result; complete other unblocked work first. Narrow fixes require only proportionate checks.
 
-Identify a few governing principles that can generate many consistent decisions. Draw from the actual subject matter, content, capabilities, cultural context, or personality of the work. If a metaphor or organizing idea helps, carry its logic through the relevant experience rather than applying it as surface decoration. Do not force a metaphor where none is useful.
+## 6. Deliver the outcome, not the report
 
-Build relationships between elements: repeated motifs, meaningful variations, visual and behavioral continuity, and intentional contrast. Treat stylistic identity as a system: preserve its characteristic visual language, content, tone, and behavior across newly introduced features and states. Reference the actual work rather than approximating it with a generic fashionable equivalent. Derive any deviation from a specific reason. Reuse familiar conventions where they help people understand or operate the work. Make departures where the intended experience benefits from them. Distinctiveness can arise from familiar elements arranged with unusually precise judgment; novelty alone does not establish identity.
+Before declaring an implementation complete, inspect the applicable acceptance conditions:
 
-### 4. Derive decisions from the intention, not the reverse
+- The actual visual composition communicates the distinctive intention, even at rest; the whole journey is coherent, not just the hero.
+- Supported interactions have generous, truthful feedback, justified omissions, and clear access; expressive work rewards curiosity repeatedly without crowding.
+- Relevant state, identity, motion, geometry, input ownership, intermediate frames, interruption, and responsive behavior are correct.
+- Essential accessibility, performance, usability, and integration/regression checks pass; inspect real runtime and relevant devices or available equivalents.
+- Material failures found during review have been corrected and re-evaluated.
 
-For consequential choices, ask:
+Use direct evidence and honest qualitative judgment. Do not invent audience scores, measured surprise, recall, visual tests, or independent review. Missing audience research does not excuse obvious correctable weaknesses. No single passing build, screenshot, or signature feature validates the entire experience.
 
-| Question | What to establish |
-|---|---|
-| What experience am I trying to create here? | The intended perception, feeling, understanding, or behavior at this moment. |
-| Why does this element exist? | Its reason, intended outcome, actual function, or a real constraint. |
-| Why here, now, and in this form? | Fit with the surrounding experience, hierarchy, medium, and context. |
-| How does it relate to the rest of the work? | A coherent visual, conceptual, or behavioral relationship. |
-| What would change if it were replaced or removed? | Whether it contributes meaningfully or is merely a default. |
-| What does it cost? | Attention, effort, accessibility, delay, complexity, maintenance, or other relevant trade-offs. |
-
-Extend the same reasoning to absences, timing, and transitions: why does an entity appear, remain, move, wait, change, or leave? What happens if the person interrupts it, changes context, or returns? Why does one element respond while another stays still? If the only answer is component lifecycle, a library default, convenience, or a timer expiring, examine whether the implementation contradicts the intended experience. A deliberate static, instantaneous, or conventional response can be the right answer.
-
-Apply these questions before implementation and revisit them when the result exposes a problem. Do not use the intention to rationalize a preselected aesthetic. Compare alternatives where useful against the same intended experience. Retain the richest or simplest expression that best serves it, not automatically the most conventional or the most elaborate.
-
-### 5. Eliminate generic design through specificity
-
-Inspect for choices that feel interchangeable with unrelated products: boilerplate copy, decorative filler, arbitrary cards or badges, fashionable effects without a role, generic imagery, identical treatment of unequal content, and disconnected interactions. These are signals to investigate, not a prohibited list of components or styles.
-
-Apply a substitution test: if the product name, subject, or content were replaced with something unrelated, would the experience still make essentially the same sense? Where the work should have a distinctive identity, identify the missing relationship and redesign the affected choices around the actual subject and intended experience. Do not introduce arbitrary novelty simply to pass this test. Routine or standardized interfaces can appropriately share conventions.
-
-Look for both excess and absence. Remove or rework elements that dilute the intended experience. Add missing expression, depth, character, or behavior when the artifact feels generic because it has not carried its intention far enough. Do not reduce the design to bare utility merely to eliminate superficial ornament.
-
-### 6. Express the intention throughout the experience
-
-Make the intention perceptible through the artifact itself, rather than relying on a separate explanation. Use the properties of the medium to create the intended effect. Consider first impressions, pacing, ordinary use, transitions, interactions, feedback, exceptional states, and return visits. A beautiful component that breaks the overall experience is a failed decision. Treat transitions as part of the designed experience, not as connective effects added at the end. Carry the same experiential logic across all supported paths, including interruption, return, and device changes. Preserve the user's mental model rather than composing independently attractive screens.
-
-When a defect exposes a contradiction in the underlying concept or architecture, correct that contradiction within scope instead of accumulating local exceptions. For instance, if a single enduring entity is repeatedly reset on navigation, establish its shared identity and lifecycle rather than tuning each entrance separately. Do not replace a distinctive existing interaction with a generic fallback solely because the original is hard to implement. Simplify only when it better serves the intention or a genuine constraint requires it; preserve the essential experience.
-
-Represent meaningful real states and processes faithfully. Use behavior to communicate when legible; use explicit language where instructions, consent, status, errors, or accessible alternatives are needed. Carry the same design character into functional details instead of treating them as an afterthought. When an experience promises a recognizable tool, game, or capability, decide its intended scope and deliver the behavior it promises, not a decorative imitation. If an interaction is deliberately fictional or simplified, make its limits coherent. Ground expressive concepts in real subject matter and verified content; never invent facts to complete a metaphor. Keep essential content and primary tasks directly accessible even when an optional exploratory path is elaborate.
-
-Derive device-specific layouts and input behavior from the same intended experience. Adapt geometry, controls, and pacing to each environment rather than shrinking a desktop design or replacing its established strengths to accommodate mobile. Preserve the intended capabilities across supported contexts; explicitly justify any unavoidable differences.
-
-When a deeper craft pass is warranted, use the attention-to-detail skill if available. Give it the experiential intention and established design language so its refinements extend the same experience.
-
-### 7. Execute and verify
-
-Implement the requested work when implementation is in scope. Inspect the actual result in its medium and relevant contexts. Compare what a person would encounter with the experiential intention: does the artifact convey the desired character, support the intended actions, and create the intended progression? Check representative content and states, accessibility, and functional behavior. Distinguish observed behavior from inferred audience reactions; do not claim that users feel a particular way without evidence.
-
-For review-only work, identify concrete mismatches between intention and execution, their experiential consequences, and actionable corrections. Do not redesign without authorization. Correct concrete failures before declaring an implementation complete. Check the inferred rules against observable behavior, including atypical paths and transitions. When a user reports the same class of issue repeatedly, identify the general rule being violated and inspect other in-scope instances. Do not turn an isolated example into a universal design requirement; preserve the underlying intention.
-
-## Creative autonomy
-
-Take responsibility for consequential creative choices within the brief. Develop a distinctive, coherent experience rather than waiting for the user to specify every detail. Propose or implement relevant refinements when they deepen the intention. Do not introduce unrelated requirements, change the established decision criteria, or turn a narrow fix into a redesign. An ambitious or unconventional choice is appropriate when it makes the experience more itself.
-
-For substantial expressive work, a polished but interchangeable design, one impressive effect surrounded by generic behavior, or a collection of unrelated surprises does not meet the intended standard. The result must communicate its distinctive intention and reward attention repeatedly without crowding ordinary use.
-
-## Completion check
-
-- Is the intended experience concrete enough to guide decisions before implementation?
-- Can consequential choices be traced to a reason, intention, and actual function, grounded in the experience, context, or real constraints without invented rationales?
-- Does the design fulfill its promised capabilities and preserve its characteristic identity across supported contexts?
-- Does the artifact feel specific to its subject and have a coherent point of view, rather than a generic template with different content?
-- Do form, content, behavior, and details reinforce the same experience across relevant states and transitions?
-- Do persistent entities retain their identity, do actors behave in line with their purpose, and do changes follow the experience's established logic where applicable?
-- Does every supported interaction in scope have feedback that serves its intended function and preserves continuity, or an explicitly stated and defensible reason for its absence?
-- Where expression and discovery are intended, does the experience contain surprising depth without crowding ordinary use or weakening its internal logic?
-- Does the design still make sense without a written explanation of its intended effect?
-- Have missing expressive opportunities as well as distracting elements been addressed within scope?
-- Have relevant functional claims been verified, and are unverified experiential judgments and other limitations explicit?
-
-Pass the applicable completion checks before representing implementation as complete. If an internal review finds material design failures, correct them and re-inspect during the same authorized task while feasible; a list of known defects is not completion. If an essential check cannot be performed or a material failure remains, label the result incomplete or a prototype and identify the blocker. Do not stop merely because the artifact is attractive, functional, or structurally complete.
-
-When motion is central to the intended experience, use `portfolio-animation-craft` if available to carry the established logic into animation implementation. Derive project-specific motion rules from the project's own intention and interaction contracts; the skill prescribes no aesthetic or feature set. Share the intention and acceptance criteria with the craft pass.
+Working branches and draft experiments are valid for obtaining evidence. Do not mark ready, merge, publish, or deploy a purportedly completed result with known material failures or failed/missing essential validation. Respect release authority and required checks. If genuinely blocked, retain safely staged work where feasible, state precisely what remains and why, and do not claim completion. Audit-only work reports findings without unauthorized edits. Stop when the actual goal is realized and further improvements would not materially benefit it within scope.
