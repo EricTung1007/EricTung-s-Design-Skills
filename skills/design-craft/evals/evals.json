@@ -1,0 +1,35 @@
+{
+  "skill_name": "design-craft",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a responsive one-page exhibition for an imaginary archive of 12 lost urban sounds. It should feel distinctly authored, make a strong first impression, and reward exploration. Use original or clearly labeled fictional content; do not claim real recordings exist. Keep the primary content accessible without discovering a secret. Deliver working HTML/CSS/JS and inspect it in a browser if available.",
+      "expected_output": "Working responsive artifact whose resting composition and native interactions are specific to sound, place, or memory; cohesive visual hierarchy; meaningful, uncluttered discoveries; truthful feedback; actual render and interaction evidence or explicitly identified limitations.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Make a small interactive portfolio for a fictional ceramicist who makes repaired porcelain and studies fracture patterns. Include three fictional works clearly labeled as such. The work should be memorable without a busy interface. Build a real responsive page rather than giving me a design plan.",
+      "expected_output": "Distinctive authored visual composition grounded in the supplied subject, varied treatment of the works, meaningful interaction and surprise derived from the subject, coherent ordinary and exploratory journeys, working output and honest verification.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Build a compact medication inventory status demo with invented, clearly marked sample data. Prioritize legibility, reliable selection and status, recovery from invalid quantities, keyboard operation and reduced motion. Do not turn it into a game or claim it is a clinically validated tool.",
+      "expected_output": "Functional serious utility with clear hierarchy, truthful visual feedback, deliberate interaction boundaries, accessible status and validation, and no unrelated expressive distractions.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Create a small demo of a persistent object that opens to reveal its contents. When open, the object is deliberately passive and scrolling manipulates only the contents. Support reversible opening, keyboard access to the opening control, and reduced motion. Inspect real event delivery and check that the open object does not advertise dragging.",
+      "expected_output": "Correct implementation of the distinct input ownership in each state, preserved identity, truthful affordances, interruption and reverse paths, no invented drag requirement, and relevant runtime evidence.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Build a responsive interactive story with a beginning and a distinct secondary scene. Then audit your own implementation against the original intent. If you find material in-scope defects, correct and retest them rather than giving me another plan. Keep the ordinary reading path clear.",
+      "expected_output": "A working story with coherent visual and behavioral language across scenes; actual self-review followed by correction when defects are found; evidence of verification; no claim of completion if essential validation remains blocked.",
+      "files": []
+    }
+  ]
+}

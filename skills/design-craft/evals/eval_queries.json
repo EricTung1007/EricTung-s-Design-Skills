@@ -1,0 +1,82 @@
+[
+  {
+    "query": "make my portfolio feel unique and memorable, not a template",
+    "should_trigger": true
+  },
+  {
+    "query": "redesign this app landing page so it has a real visual identity",
+    "should_trigger": true
+  },
+  {
+    "query": "can you make this exhibition full of little discoveries without making it busy",
+    "should_trigger": true
+  },
+  {
+    "query": "improve the animation between these screens, especially interruption and reversal",
+    "should_trigger": true
+  },
+  {
+    "query": "the interface feels dead; give the interactions thoughtful visual feedback",
+    "should_trigger": true
+  },
+  {
+    "query": "audit my design and tell me where the intention and execution diverge; don't edit",
+    "should_trigger": true
+  },
+  {
+    "query": "build a polished responsive UI for this tool",
+    "should_trigger": true
+  },
+  {
+    "query": "make our dashboard's status and error feedback clearer and more consistent",
+    "should_trigger": true
+  },
+  {
+    "query": "the object jumps back to the start whenever i navigate; fix the continuity",
+    "should_trigger": true
+  },
+  {
+    "query": "use design-craft on this existing project and make the visual design less generic",
+    "should_trigger": true
+  },
+  {
+    "query": "explain what a CSS grid is in two sentences",
+    "should_trigger": false
+  },
+  {
+    "query": "calculate my monthly loan payment",
+    "should_trigger": false
+  },
+  {
+    "query": "write an email asking for a project deadline extension",
+    "should_trigger": false
+  },
+  {
+    "query": "convert these JSON records to CSV",
+    "should_trigger": false
+  },
+  {
+    "query": "fix this SQL query's syntax without touching the UI",
+    "should_trigger": false
+  },
+  {
+    "query": "what is the current exchange rate",
+    "should_trigger": false
+  },
+  {
+    "query": "translate this paragraph to Traditional Chinese",
+    "should_trigger": false
+  },
+  {
+    "query": "add unit tests for this pure date parsing function",
+    "should_trigger": false
+  },
+  {
+    "query": "compare CPU benchmark scores",
+    "should_trigger": false
+  },
+  {
+    "query": "explain how a TCP handshake works",
+    "should_trigger": false
+  }
+]

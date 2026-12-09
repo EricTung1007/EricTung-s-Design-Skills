@@ -1,40 +1,27 @@
 # Agent installation guide
 
-This repository contains three independent Agent Skills. If a user asks you to install EricTung's Design Skills, install all three unless they select specific skills.
+Install the canonical `design-craft` skill when a user requests EricTung's Design Skills. The three older names are legacy compatibility entries; do not install or load all four by default.
 
-## Installation procedure
+## Installation
 
-1. Identify the current agent host, target project, and requested installation scope. Use project scope by default; use global scope only if the user requests it or the installation context clearly calls for it. Do not install into unrelated hosts or projects.
-2. Inspect the selected skill files and check for existing installations with the same names. Preserve existing customizations unless the user authorizes replacement.
-3. If the Skills CLI is available and permitted, use it. For a non-interactive installation, substitute the actual supported agent identifier for `AGENT_ID`:
+1. Identify the agent host, target project, and requested scope. Prefer project scope unless global scope is requested or clearly intended. Preserve existing customizations and unrelated settings.
+2. Inspect `skills/design-craft/SKILL.md` and its bundled references. If a compatible Skills CLI is available and permitted, substitute the real agent identifier:
 
    ```sh
-   npx skills add EricTung1007/EricTung-s-Design-Skills --skill design-intention --skill attention-to-detail --skill portfolio-animation-craft -a AGENT_ID -y
+   npx skills add EricTung1007/EricTung-s-Design-Skills --skill design-craft -a AGENT_ID -y
    ```
 
-   Add `-g` for global scope. Examples of agent identifiers are `opencode` and `claude-code`. Do not run the placeholder literally. Respect the host's permission prompts and security policies.
-4. If the CLI is unavailable, clone the repository or retrieve the selected skill directories using a trusted GitHub connection. Consult the current host documentation for its skill discovery directory. Copy each entire selected directory, preserving its name and `SKILL.md`. Do not paste the skill contents into an unrelated system prompt or overwrite unrelated settings.
-5. Verify that each requested `SKILL.md` exists in the actual installation location, that its YAML `name` matches its directory, and that the host recognizes it if discovery can be checked. For CLI installations, `npx skills list` (or `npx skills list -g` for global scope) can help verify the result. Reload the agent session only if the host requires it.
-6. Report which skills were installed, the exact paths and scope, and any failed or unverified steps. Do not claim successful installation based solely on downloading the repository.
+   Add `-g` only for global scope. Examples of agent identifiers are `opencode` and `claude-code`; do not run the placeholder literally. Respect host permissions.
+3. Otherwise retrieve the directory using a trusted source and copy the entire `skills/design-craft/` directory into the documented discovery directory. Do not paste the skill into unrelated system prompts.
+4. Verify the actual installed `SKILL.md`, matching folder/name, bundled reference paths, and recognition by the host if possible. For CLI installations, `npx skills list` (or `npx skills list -g`) can help.
+5. Report the actual path, scope, and any failed or unverified steps. Do not claim installation from downloading alone.
 
-## Skill inventory
+## Migration and maintenance
 
-| Name | Source | When to use |
-| --- | --- | --- |
-| `design-intention` | `skills/design-intention/SKILL.md` | Establish or evaluate the intended experience and derive a coherent design. |
-| `attention-to-detail` | `skills/attention-to-detail/SKILL.md` | Refine craftsmanship, interactions, edge cases, and discoverable depth. |
-| `portfolio-animation-craft` | `skills/portfolio-animation-craft/SKILL.md` | Refine motion-intensive interactions, perceptual continuity, input ownership, synchronized layers, and interruption across interactive experiences. |
+Existing installations of `design-intention`, `attention-to-detail`, or `portfolio-animation-craft` can keep working. Install `design-craft` at the appropriate scope and use it as the sole authoritative workflow; retire redundant legacy copies only when authorized. Never delete local customizations without permission. Use `npx skills check` and the supported update command for CLI installations; compare upstream and installed files for manual installations.
 
-When the core skills are relevant, use `design-intention` first to establish the direction, then use `attention-to-detail` to deepen execution. For motion-intensive work, also use `portfolio-animation-craft`; derive its applicable motion rules from the actual project's intent, interaction contracts, and evidence. Share the intention, transition map, and verification evidence. Read the full applicable skill instructions rather than relying on these summaries. Load the relevant bundled references for substantial interaction or continuity work; each skill remains independently usable. Preserve the full skill directory on installation or update, including its references.
+## Execution
 
-For substantial expressive work, apply the generative design grammar and interaction composition references. The expected result is distinctive, deeply crafted, full of coherent surprises without crowding, and generous with purposeful visual feedback. Deliberately decide which plausible interactions to support or omit; preserve the project's own rules. For narrow revisions, apply only the relevant parts of the method. Do not mistake a passing build or a written rationale for demonstrated experience quality.
+Use [design-craft](skills/design-craft/SKILL.md) before and during authorized implementation. Read only the bundled references relevant to the task. For substantial expressive work, compare actual visual hypotheses and prove the strongest concept before broad rollout. Build rich subject-derived behavior, inspect the actual artifact, and correct material failures before delivery. A self-audit during unfinished authorized implementation is part of the correction loop; explicit audit-only requests remain read-only. Preserve the user's goal and release authority. Do not treat a successful build or a rationale as design acceptance.
 
-## Execution and delivery discipline
-
-Apply the installed skills from the start of an authorized implementation task. Establish the intention and acceptance conditions, validate the risky behavior in a working slice where practical, implement and inspect coherent increments, self-review, correct, and verify before delivery. Internal prototypes may fail; failed prototypes are not completed results. Use the attention-to-detail [pre-delivery quality gates](skills/attention-to-detail/references/pre-delivery-quality-gates.md) when available. Do not mark ready, merge, publish, or deploy a supposedly completed change with known material defects or missing/failed essential validation. Stage incomplete work safely and identify genuine blockers; do not ask the user to initiate routine self-audits or approve every creative decision. Match the process to the requested scope; audit-only tasks remain read-only unless implementation is authorized.
-
-## Maintenance
-
-For CLI installations, use `npx skills check` to check for updates and `npx skills update design-intention attention-to-detail portfolio-animation-craft` to update the selected skills. Match the existing installation scope and review conflicts with local changes. For manual installations, retrieve the current upstream files and compare them with the installed copies before replacement.
-
-When contributing changes to this repository, follow [CONTRIBUTING.md](CONTRIBUTING.md). Keep each skill independently installable. Preserve its front matter, and report the actual validation performed.
+Follow [CONTRIBUTING.md](CONTRIBUTING.md) when changing the skill. Keep the canonical skill self-contained and concise; do not add redundant core instructions to its references.
