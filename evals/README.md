@@ -1,10 +1,12 @@
 # Design skill evaluation protocol
 
-This is an unexecuted evaluation suite for comparing agent behavior with and without the three skills. It is not evidence of improved performance.
+This is an unexecuted evaluation protocol for comparing the unified design-craft skill against no skill and the preceding three-skill version. It is not evidence of improved performance.
+
+Use the concrete [output-quality cases](../skills/design-craft/evals/evals.json) and [trigger cases](../skills/design-craft/evals/eval_queries.json). Test description triggering separately from output quality. For the latter, compare actual rendered artifacts blind where feasible; record time, tokens, tool availability and material errors. Start with a few cases on the intended model, then expand across models only when the results justify it.
 
 ## Procedure
 
-Use the same model/version, reasoning budget, tool access, starting repository or brief, assets, task prompt, and acceptance constraints for both conditions. Run independent fresh sessions; one condition loads the relevant skills, the other does not. Record all material differences and execution cost. Repeat when practical; randomize presentation to reviewers and conceal the condition if feasible. Evaluate the actual implementation, not its rationale or screenshots alone. Preserve ordinary usability, accessibility, and scope.
+Use the same model/version, reasoning budget, tool access, starting repository or brief, assets, task prompt, and acceptance constraints for both conditions. Run independent fresh sessions; one condition loads design-craft, the other does not (or loads the pinned preceding version). Record all material differences and execution cost. Repeat when practical; randomize presentation to reviewers and conceal the condition if feasible. Evaluate the actual implementation, not its rationale or screenshots alone. Preserve ordinary usability, accessibility, and scope.
 
 ## Representative tasks
 
@@ -26,6 +28,7 @@ Add a controlled task in which the first plausible concept is generic, a DOM cha
 
 Rate each applicable dimension from 0 to 3 using concrete observations: 0 absent or contradictory, 1 superficial/incomplete, 2 coherent and functional, 3 distinctive, deeply realized, and verified for the applicable scope. Mark unverified evidence separately rather than awarding a pass. Do not require playful features in serious utilities or unrelated work in narrow fixes.
 
+- First-encounter visual composition at rest: hierarchy, typography, scale, image/content relationship, distinctive visual point of view, and mobile composition.
 - Strong intention and subject-specific generative rules.
 - Repeated coherent surprises without permanent crowding, where appropriate.
 - Deliberate interaction coverage and generous truthful visual feedback.
