@@ -30,7 +30,7 @@ Self-review before delivery. Use the actual user journey, not only the source or
 - Craft: are optical details, continuous motion, input routing, shared identity, interruption, reversal, responsive geometry, and cleanup coherent at the relevant scales?
 - Reliability: do relevant builds, targeted regressions, browser/runtime checks, and required release checks actually pass? Check the exact candidate revision where possible. A successful deployment is not evidence that the product passed these checks.
 
-Distinguish confirmed failure, unverified evidence, intentional exception, and optional enhancement. A subjective design judgment must be identified as such; do not invent audience measurements or numerical scores. When a material gate fails, correct the cause, repeat the relevant checks, and inspect the result again within the same task where feasible. Do not lower the requested standard to obtain a passing label. Do not pursue unrelated improvements or unlimited iteration.
+Distinguish confirmed failure, unverified evidence, intentional exception, and optional enhancement. A subjective design judgment must be identified as such; do not invent audience measurements or numerical scores. When a material gate fails, correct the cause, repeat the relevant checks, and inspect the result again within the same authorized task while useful work is possible. Do not lower the requested standard to obtain a passing label. Do not pursue unrelated improvements or unlimited iteration.
 
 ## Gate 5: Delivery and release
 
@@ -45,6 +45,6 @@ Do not bypass branch protection or publish a failed candidate merely to obtain a
 
 ## Scope
 
-For a narrow change, use a proportionate version of the same gates: intended behavior, relevant implementation and regression, verification, delivery. For an audit-only task, inspect and report without unauthorized changes. For a concept-only task, deliver the requested concept with its validation limits; do not claim an implementation exists. A genuine tool, access, scope, or resource blocker is a reason to report incomplete work, not a reason to invent evidence.
+For a narrow change, use a proportionate version of the same gates: intended behavior, relevant implementation and regression, verification, delivery. A self-audit of unfinished authorized implementation is a correction gate, not automatically a read-only task. For an explicit audit-only or standalone audit task, inspect and report without unauthorized changes. For a concept-only task, deliver the requested concept with its validation limits; do not claim an implementation exists. A genuine tool, access, scope, or resource blocker is a reason to report incomplete work, not a reason to invent evidence.
 
 The deliverable is the experience itself and evidence of its quality. Keep review notes lightweight, reuse existing project artifacts, and make substantive improvements rather than producing a ritual checklist.
