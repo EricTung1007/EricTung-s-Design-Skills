@@ -2,13 +2,13 @@
 
 Make movement feel deliberately authored. Motion should reveal relationships, respond to real input, communicate state, support understanding, or create an experience specific to the work. Pursue exceptional detail and discoverable depth where appropriate, without crowding the ordinary experience or compromising essential tasks.
 
-This skill applies to any interactive product, website, application, game, visualization, or installation. It prescribes no motif, object, aesthetic, renderer, framework, physical model, duration, or feature. The installation name is retained for compatibility. Project-specific behavior belongs in the project's own design and transition contracts. Apply the shared design-craft intention, entity inventory, feedback coverage, and verification evidence.
+This reference applies to any interactive product, website, application, game, visualization, or installation. It prescribes no motif, object, aesthetic, renderer, framework, physical model, duration, or feature. Project-specific behavior belongs in the project's own design and transition contracts. Apply the shared design-craft intention, entity inventory, feedback coverage, and verification evidence.
 
 ## Mandatory motion quality gates
 
 Use this skill before and during implementation, not only after a user requests an audit. For substantial motion work, first establish the intended behavior, relevant state ownership, and observable motion acceptance conditions. Prove the highest-risk transformation or interaction in a working slice in the actual medium where possible before expanding it. Preserve existing successful behavior.
 
-Inspect and correct intermediate states, timing, geometry, input delivery, interruptions, reverse paths, responsive variations, and cleanup during implementation. A visually attractive endpoint or passing build does not validate a motion system. Do not ship a nominal implementation that fails its own motion contract. Fix and retest material failures within the same authorized task when feasible. Keep incomplete or unverified work clearly marked and staged; do not mark ready or merge/release a completed change while material motion defects or essential verification gaps remain. Never bypass required checks. For audit-only requests, report evidence without unauthorized changes.
+Inspect and correct intermediate states, timing, geometry, input delivery, interruptions, reverse paths, responsive variations, and cleanup during implementation. A visually attractive endpoint or passing build does not validate a motion system. Do not ship a nominal implementation that fails its own motion contract. Fix and retest material failures within the same authorized task while useful work remains possible. Keep incomplete or unverified work clearly marked and staged; do not mark ready or merge/release a completed change while material motion defects or essential verification gaps remain. Never bypass required checks. For audit-only requests, report evidence without unauthorized changes.
 
 ## 1. Establish the motion contract
 
