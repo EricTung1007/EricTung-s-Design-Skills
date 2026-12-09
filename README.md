@@ -8,7 +8,7 @@ One unified agent skill for distinctive visual design, strong design intention, 
 
 [design-craft](skills/design-craft/SKILL.md) is the canonical skill. It combines art direction, generative design grammar, interaction composition, meticulous visual detail, motion craft, and evidence-based delivery in one workflow. Use it before implementation, not merely for a retrospective audit.
 
-Install the entire skill directory with its bundled references. Load the references relevant to the task; the core is intentionally concise. No portfolio motif, visual style, framework, or runtime dependency is required.
+Install the entire skill directory with its bundled references. Load the references relevant to the task; the core is intentionally concise without reducing the design requirements. The complete pre-consolidation intention and detail methods are preserved in [Intention method](skills/design-craft/references/intention-method.md) and [Detail method](skills/design-craft/references/detail-method.md), alongside [Motion craft](skills/design-craft/references/motion-craft.md). These are active, task-relevant requirements, not archival examples. No portfolio motif, visual style, framework, or runtime dependency is required.
 
 ## Installation
 
