@@ -1,100 +1,87 @@
 ---
 name: portfolio-animation-craft
-description: "Design, implement, fix, and audit expressive, purposeful motion and state transitions in any interactive experience: perceptual continuity, entity identity, input ownership, choreography, pacing, synchronized layers, responsiveness, and verification."
+description: "Legacy compatibility entry for the unified design-craft skill. Use design-craft for new installations; this entry preserves the core workflow for older installations."
 ---
 
-# Animation Craft
+# Design Craft (legacy entry)
 
-Make movement feel deliberately authored. Motion should reveal relationships, respond to real input, communicate state, support understanding, or create an experience specific to the work. Pursue exceptional detail and discoverable depth where appropriate, without crowding the ordinary experience or compromising essential tasks.
+This name is retained for existing installations. The canonical skill is `design-craft`. If it is installed, use it and its bundled references as the single authoritative workflow; do not repeat this skill or run separate audits. Otherwise, use the self-contained core below. For substantial work, retrieve the canonical reference files through a trusted available source if permitted. Do not silently install or modify unrelated agent settings.
 
-This skill applies to any interactive product, website, application, game, visualization, or installation. It prescribes no motif, object, aesthetic, renderer, framework, physical model, duration, or feature. The installation name is retained for compatibility. Project-specific behavior belongs in the project's own design and transition contracts. Use design-intention and attention-to-detail when available; share the same intent, entity inventory, feedback coverage, and verification evidence.
+Canonical source: https://github.com/EricTung1007/EricTung-s-Design-Skills/tree/main/skills/design-craft
 
-## Mandatory motion quality gates
+Make something worth experiencing. For expressive work, seek a striking first impression, a distinctive point of view, almost obsessive attention to detail, and a succession of meaningful surprises without a crowded surface. Give the user generous visual feedback. Every design decision has a reason, intention, and function; beauty, atmosphere, humor, play, and emotional resonance count as functions. Do not equate craft with minimalism, decoration, complexity, or feature count.
 
-Use this skill before and during implementation, not only after a user requests an audit. For substantial motion work, first establish the intended behavior, relevant state ownership, and observable motion acceptance conditions. Prove the highest-risk transformation or interaction in a working slice in the actual medium where possible before expanding it. Preserve existing successful behavior.
+**Own the outcome.** A plan, commit, successful build, or audit is not the goal. For authorized implementation, keep creating, inspecting, correcting, and retesting while material in-scope failures remain and useful work is possible. A request to "audit yourself" during unfinished implementation is a quality gate, not a withdrawal of implementation authority. Explicit audit-only/read-only or standalone audit requests remain read-only. If genuinely blocked or directed to stop, report the concrete blocker and incomplete status. Do not promise later work.
 
-Inspect and correct intermediate states, timing, geometry, input delivery, interruptions, reverse paths, responsive variations, and cleanup during implementation. A visually attractive endpoint or passing build does not validate a motion system. Do not ship a nominal implementation that fails its own motion contract. Fix and retest material failures within the same authorized task when feasible. Keep incomplete or unverified work clearly marked and staged; do not mark ready or merge/release a completed change while material motion defects or essential verification gaps remain. Never bypass required checks. For audit-only requests, report evidence without unauthorized changes.
+## 1. Art direction before components
 
-## 1. Establish the motion contract
+For substantial expressive visual work, follow [Visual direction](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/visual-direction.md). Start with actual content, subject, assets, existing strengths, audience, constraints, and the desired experience. Establish what the visitor should notice, feel, understand, do, and remember. Distinguish requirements, evidence, and creative choices. Never invent research, case evidence, or brand meaning.
 
-Before changing or judging motion, inspect the actual experience, user brief, design documentation, architecture, state ownership, styling, event dispatch, and relevant regression tests. Trace what a person can actually do and what the renderer actually displays. Read the connected code paths, not just a handler or component in isolation.
+Inspect relevant high-quality visual references where available, including work outside UI design. Extract principles of composition, hierarchy, typography, material, scale, and rhythm, not a reference's signature layout. Use authentic assets or create appropriate original material when feasible.
 
-For each affected entity or interaction, establish:
-- Its meaning, reason to move or remain still, role, current state, and intended relationship to other entities.
-- Its stable identity and the state that should persist: position, orientation, velocity, geometry, appearance, focus, content, selection, or progress as applicable.
-- Which inputs and events are supported in each state, which entity receives them, which controller owns each property, and when ownership changes.
-- What must change, what must remain, the intended path and pacing, completion, interruption, reversal, and recovery.
-- Which constraints and intentional exceptions are established by the project, and which choices still need to be made.
+Develop materially different visual hypotheses, not renamed concepts or palette variations. For substantial new directions, render at least three small alternatives with the same representative content and target dimensions when tools and scope permit. Compare them at the actual desktop/mobile sizes as applicable. A concept name, written explanation, or ASCII sketch is not visual proof. Discard weak candidates rather than perpetually decorating the same structure.
 
-Distinguish explicit requirements from inferred intentions and proposed improvements. Respect intentional differences between states and input modes. Do not invent a requirement to animate, expose, or manipulate an entity simply because it can be animated or manipulated elsewhere. If an established constraint is genuinely problematic, explain the specific contradiction and its consequence before proposing a change.
+Compose the whole canvas first: visual focus, scale, silhouette, type, imagery, proportion, contrast, negative space, reading rhythm, and relationships. Art-direct the small details and ordinary views as well as the hero. Recompose for the medium; do not merely shrink desktop. Design resting states to be compelling even with animation muted. Inspect actual rendered output, without the explanatory rationale, against the brief and visual references. Judge the artifact, not its description.
 
-## 2. Preserve identity and perceptual continuity
+Reject generic compositions, interchangeable motifs, weak hierarchy, repetitive content frames, and an impressive hero attached to ordinary inner views when they contradict the goal. Cards, grids, gradients, large type, and other techniques are not prohibited; they must earn their role. Do not replace an ordinary template with a fashionable but equally ordinary editorial layout. Prove the strongest direction through a small integrated working slice with real content, defining behavior, ordinary access, and a meaningful secondary state before broad implementation where practical.
 
-- Treat persistent entities as the same things throughout navigation, transformations, resizing, and changes of rendering representation. Preserve relevant live state unless an intentional action changes it. A renderer may be replaced if the handoff preserves perceptual identity and meaningful state.
-- Capture current rendered geometry, pose, progress, velocity, and relevant appearance when beginning or interrupting a transition. Convert between coordinate spaces explicitly. Do not restart from stale endpoints, substitute an unrelated pose, or hide a discontinuity with opacity, an overlay, or a duplicate.
-- Distinguish a change of view, camera, container, or representation from a change of the entity itself. During a transformation, preserve the relationship between the source, parts, contents, and result as the design requires.
-- An input may legitimately change its target or effect as an entity changes state. Preserve the meaningful relationship, scale, direction, or rhythm of the input when the intention calls for it. A stationary container and moving contents, for example, can be a coherent continuation of one interaction. A fixed entity is not a defect merely because another entity now owns the movement.
-- Keep purposeful resting states. Do not invent motion for idle entities, manufacture work for actors, or reset state simply because a view remounts.
+## 2. Generate a distinctive design grammar
 
-## 3. Design causal, interruptible movement
+For substantial expressive work, use [Generative craft](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/generative-craft.md). Extract the subject's physical, semantic, cultural, functional, spatial, and temporal properties. Derive native behavior:
 
-- Every motion has a reason in the experience. Derive the direction, trajectory, sequence, and response from actual input, actual work, a meaningful state change, or an explicit expressive intention. Honor the physical or conceptual rules the experience establishes; stylization is legitimate when consistent.
-- Give each animated property an explicit owner or deliberate composition rule. Resolve conflicts between direct manipulation, inertia, simulation, navigation, real process updates, and ambient motion according to the project's actual semantics. A timer expiring is not, by itself, a justification for overriding meaningful user state.
-- Retarget from the current rendered state when inputs change. Preserve velocity where meaningful; handle cancellation, rapid repetition, reverse travel, focus loss, stale callbacks, loading races, and environmental changes. Cancel superseded work and clean up temporary resources.
-- If exit is conceptually the inverse of entry, reverse the same relationship and path. If exit has a different cause, design the appropriate path instead. Skipping should accelerate or resolve the actual transition; instantaneous changes are valid when intentional or required for access, safety, or reduced motion.
-- Keep independent interactions usable and important real status timely during decorative motion. Do not introduce unnecessary waiting, fake progress, or a blocking sequence that has no experiential purpose.
+**property → governing rule → trigger → observable response → experiential contribution**
 
-## Behavioral grammar and composition
+Choose a few fertile rules that generate many related details. The organizing idea may be a relationship, material, process, information structure, rhythm, or entity. No central object or metaphor is mandatory. Define roles, states, identity, ownership, constraints, and what changes or persists. If something appears to act, give its behavior a coherent purpose; represent real processes faithfully.
 
-For substantial motion work, derive a coherent behavioral vocabulary from the actual project's intention: how space, motion, material, state, feedback, and time relate. Reuse established rules across related features; do not apply a universal motion style or arbitrary fixed timing.
+Ask what happens when rules, entities, inputs, and states meet. Explore meaningful combinations, alternative responses, sustained manipulation, unusual contexts, and hidden implications. Choose and implement the strongest coherent ideas rather than collecting effects. A good surprise is unexpected before discovery and understandable afterward. Preserve a clear, excellent ordinary experience; deeper behavior should emerge through use instead of occupying the interface permanently.
 
-Inspect meaningful combinations of supported inputs, state changes, entities, and environmental conditions. Determine whether their effects should compose, transfer ownership, remain independent, or be deliberately constrained. Look for native opportunities to deepen the experience through such combinations. Verify continuity and feedback when these behaviors overlap, including interrupted transitions and return paths. Never invent coupling merely to increase interaction count.
+Use the substitution test: could unrelated content and identity be inserted without changing the experience? Where distinctiveness matters, redesign the missing relationship. Use the removal test to distinguish valuable expression from filler; do not discard aesthetic or playful contributions merely because they are optional. For conceptual and state contracts, see [Intent in action](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/intent-in-action.md).
 
-## 4. Choreograph pace and synchronize related layers
+Carry the same grammar into navigation, content, inner views, controls, exceptional states, and return visits. Shared rules need not mean identical composition. A serious utility may express depth through precision and trustworthy state instead of play. Static media deserve equivalent care without invented digital interactions.
 
-- Establish a motion vocabulary appropriate to the work: characteristic speeds, durations, easing, acceleration, settling, and relationships among related transitions. Use consistent perceived pace where actions imply the same kind of movement; choose timing relative to distance, scale, input intensity, and meaning. Intentional contrast is valid. Do not impose one duration, curve, or speed on unrelated actions.
-- Evaluate starts, stops, handoffs, direction changes, and intermediate velocities, not just total duration. Avoid abrupt accelerations, unexplained pauses, sluggish feedback, and speed changes that break the established character. Use input-driven motion, interpolation, or simulation as appropriate.
-- Related layers representing one event must agree on logical state and progress. Coordinate geometry, transforms, materials, lighting, shadows, clipping, masks, labels, hit regions, sound, haptics, and callbacks where relevant. Use a shared progress source or equivalent coordination; independent effects need not share a clock unless their meaning requires it.
-- When parts separate, transform, or rejoin, ensure their boundaries and internal surfaces follow the actual geometry. Remove obsolete seams, duplicate outlines, masks, overlays, hit regions, and temporary layers at the correct moment, including cancellation. A focus effect should reinforce rather than accidentally duplicate a boundary.
-- For depicted actors or process visualizations, connect movement to actual roles, targets, and work. When a moving indicator represents an insertion or action point, align it to the measured location at the time of the event. Provide meaningful idle behavior if continued presence is implied.
+## 3. Spoil the user with visual feedback
 
-## 5. Make feedback truthful and respect interaction boundaries
+Every meaningful candidate interaction is deliberately supported or deliberately omitted. Explore naturally plausible input across surfaces and states: approach, focus, press, release, hover, drag, scroll, continuous input, selection, keyboard/touch, repeated actions, hidden paths, pending, failure, interruption, recovery, and environment changes as relevant.
 
-Every supported interaction must have perceptible, intentional feedback, with a visual response by default, or a specific documented reason for its absence. Consider plausible interaction opportunities deliberately; preserve non-interactive states when their purpose warrants it. The manipulated object or native control state can itself provide sufficient feedback. Cover invitation, receipt, progress, outcome, rejection, cancellation, and recovery where applicable.
+**Every supported interaction receives perceptible, purposeful visual feedback by default.** Use movement, geometry, material, light, typography, content, emphasis, or native visual states in the design's own vocabulary. A direct visible result counts. Extra feedback must enrich rather than duplicate the signal. Cover invitation, receipt, progress, outcome, rejection, cancellation, and recovery where applicable. Never fake activity, progress, or success.
 
-- Determine the actual supported input in the current state before evaluating feedback. Inspect hit-testing, pointer events, inert or disabled state, keyboard focus, accessibility semantics, overlays, and event routing. A handler existing in source code does not prove that the interaction is reachable.
-- Do not advertise an unavailable action through a misleading cursor, label, animation, or accessibility affordance. An entity deliberately non-interactive in a particular state need not acknowledge gestures it does not invite or receive; verify that the intended input instead reaches its proper target.
-- If a supported action is rejected, constrained, or temporarily unavailable, provide meaningful feedback when needed to understand the result and recover. An explicit state-specific omission requires a concrete reason, protection of essential status and access, and evidence. Do not add arbitrary shaking, resistance, or animation just to satisfy a feedback quota.
-- Use motion, visual changes, text, sound, or haptics according to the interaction's meaning, available input modalities, and preferences. Do not represent an action as completed when it is still pending or failed.
-- Seek depth through contextual responses, continuous manipulation, combinations, and discoveries grounded in the project's own identity. Preserve successful behavior rather than replacing it with generic motion or unrelated gimmicks.
+For any deliberate absence of interaction or feedback, establish the specific condition and experiential reason. Protect reading, attention, spatial logic, essential status, accessibility, and recovery. Generic minimalism or implementation inconvenience is not a sufficient reason. Group equivalent cases; do not create pixel-by-pixel paperwork. Verify actual hit-testing, event delivery, focus, disabled/inert state, and overlays before judging a missing response. A dormant handler is not proof of a reachable action. A passive surface must not advertise a false affordance or intercept input meant elsewhere.
 
-## 6. Adapt the experience without breaking its rules
+For expressive experiences, create unusual depth across ordinary visual responses, continuous gestures, contextual combinations, and discoveries. Do not burden ordinary tasks or reveal every surprise at once. No required feature quota. Use [Interaction composition and craft pass](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/interaction-composition.md) and [Feedback and surprise coverage](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/feedback-and-surprise.md) for substantial work.
 
-- Preserve meaningful state, reading position, focus, and control availability through resizing, orientation changes, zoom, language changes, input-modality changes, and relevant system changes. Re-measure actual layout and adapt geometry, constraints, and pacing rather than scaling a screenshot or assuming desktop dimensions.
-- Give supported environments equivalent care and capabilities where appropriate. Different geometry or interaction models may be intentional; identical layouts are not required. Document real limitations and the reason for any important difference.
-- Respect reduced-motion preferences and provide non-motion feedback when necessary. Immediate state changes are appropriate when they serve access or the intended experience. Essential tasks, status, keyboard operation, and accessibility must remain available.
-- Balance animation fidelity and rendering cost. Avoid unnecessary frame work, expensive effects, input lag, layout thrashing, and resource leaks. Use adaptive rendering when useful without changing meaningful state or interaction semantics.
+## 4. Make motion and details obey the same world
 
-## 7. Verify before judging or changing
+Inspect optical details, edges, masks, glyphs, spacing, alignment, typography, image crops, material, lighting, hit regions, and content variants. Then inspect momentary feedback, continuous manipulation, scene transitions, whole-experience relationships, and time/repeat visits. A signature effect does not excuse generic or neglected surrounding behavior.
 
-For substantial work, use the existing project transition contract or a proportionate equivalent. Reuse the continuity and feedback coverage references from attention-to-detail when available.
+For motion and stateful transitions:
 
-1. Read the full relevant project context and establish expected behavior from the brief, documentation, implementation, and tests. Treat disagreements among these sources as questions to investigate, not automatic reasons to rewrite behavior. Do not use this skill's examples as project requirements.
-2. Reproduce the reported or suspected defect through a reachable input path whenever possible. Verify event delivery and actual rendered behavior; distinguish a dormant branch, an intentional limitation, a plausible risk, and an observed failure. A static code concern is not proof of a visible defect.
-3. Inspect before, early, middle, interrupted, handoff, and settled states. Exercise supported forward and reverse paths, repeated input, overlaps, cancellation, recovery, and relevant environmental changes. Check geometry, identity, layer count, timing, continuity, focus, input availability, feedback, and cleanup.
-4. For implementation work, correct the cause within scope and add targeted regressions. Check related paths without changing intentional behavior. For audit-only work, report findings with evidence and actionable corrections; do not redesign without authorization.
-5. Test relevant viewport sizes, orientations, browsers, input modes, accessibility, and reduced motion. Inspect actual animation frames and real-time feel where possible. A passing build, test existence, or final-state assertion does not establish visual quality. Distinguish what was actually executed from what was reviewed or inferred.
+- Preserve the perceived identity and relevant live state of persistent entities across views, transforms, resizing, and changes of representation. Use the current rendered geometry, pose, progress, velocity, and appearance for handoffs. Do not reset, duplicate, teleport, or hide a discontinuity behind a fade. Different renderers are fine if identity is preserved.
+- Identify each animated property's owner or composition rule. Resolve interactions among direct input, inertia, navigation, real process updates, simulation, and ambient motion according to intended semantics. A timer alone does not justify overriding meaningful state. Input can legitimately transfer to another entity; respect purposeful stillness and actual interaction boundaries.
+- Retarget from the live rendered state, preserving meaningful velocity. Support reversal, repeated inputs, cancellation, focus loss, stale work, environmental changes, and recovery. Reverse a path when exit is its conceptual inverse. Instant changes are valid when intentional. Keep important status and independent tasks usable.
+- Establish consistent perceived pacing for related movement, based on distance, input, scale, and meaning. Do not impose one duration or physics model on unrelated actions. Inspect acceleration, settling, pauses, and intermediate frames, not just endpoints.
+- Coordinate geometry, material, lighting, clipping, labels, hit regions, audio, and callbacks that depict the same event using shared progress or equivalent coordination. Follow real geometry for parts, boundaries, and seams. Remove obsolete layers and hit regions on completion or cancellation. Depicted actors' movements should correspond to real roles, work, and targets.
+- Adapt actual geometry and interaction to viewport, orientation, language, input, zoom, and relevant system changes while preserving meaningful state and focus. Provide keyboard and touch equivalents where appropriate; honor reduced motion and accessible alternatives. Keep primary tasks, critical status, and consent accessible. Avoid unnecessary frame work, lag, resource leaks, and false feedback.
 
-Record intentional hard cuts, non-interactive states, feedback omissions, and meaningful exceptions in the project's appropriate design or verification record. State what is confirmed, what is merely suspected, and what remains unverified. Never declare an intentional, correctly implemented state restriction a defect solely because another state behaves differently.
+Use [Motion craft](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/motion-craft.md) and [Continuity and verification](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/continuity-and-verification.md) for substantial motion work. These explain specialized reasoning, not a mandatory animation style.
 
-## Completion check
+## 5. Build, look, improve
 
-- Does motion serve the intended experience and its established rules?
-- Do persistent entities retain their identity and meaningful state, including during transformations and handoffs?
-- Are control ownership, interruptions, pacing, related layers, and input responses coherent?
-- Does every supported interaction have truthful feedback or a justified omission, without misleading affordances?
-- Are relevant device, input, accessibility, and environmental variations handled appropriately?
-- Is the experience unusually well crafted where the brief calls for it, without compromising ordinary use?
-- Are findings and completion claims supported by actual evidence, with limitations explicitly reported?
+Use the [Pre-delivery quality gates](https://github.com/EricTung1007/EricTung-s-Design-Skills/blob/main/skills/design-craft/references/pre-delivery-quality-gates.md) for substantial implementation. First prove the risky concept; then build coherent increments and test actual integrations. Trace consumers of changed state, structure, selectors, styling, and events. Preserve existing strengths and avoid unrelated refactors.
 
-Stop as complete only when the applicable motion quality gates and completion checks pass and further changes would not materially improve the intended quality. If verification or correction is genuinely blocked, report the specific incomplete state and evidence instead of claiming acceptance.
+Inspect actual output repeatedly: first-time arrival, ordinary repeat use, curious exploration, interruption, return, and relevant environments. For substantial creative work, explicitly set aside the written rationale and compare new rendered output against the original goal and visual references. Seek independent critique if available; never claim one occurred if it did not. If a concept fails repeatedly, change the underlying approach, not just spacing or animations.
+
+Fix remaining generic behavior, weak visual hierarchy, overlooked details, unexpressed implications, unearned effects, insufficient feedback, crowding, and integration defects. Re-run relevant checks after changes. Do not respond to a failed internal review with a proposed next version or another request for permission. A real blocker can limit the result; complete other unblocked work first. Narrow fixes require only proportionate checks.
+
+## 6. Deliver the outcome, not the report
+
+Before declaring an implementation complete, inspect the applicable acceptance conditions:
+
+- The actual visual composition communicates the distinctive intention, even at rest; the whole journey is coherent, not just the hero.
+- Supported interactions have generous, truthful feedback, justified omissions, and clear access; expressive work rewards curiosity repeatedly without crowding.
+- Relevant state, identity, motion, geometry, input ownership, intermediate frames, interruption, and responsive behavior are correct.
+- Essential accessibility, performance, usability, and integration/regression checks pass; inspect real runtime and relevant devices or available equivalents.
+- Material failures found during review have been corrected and re-evaluated.
+
+Use direct evidence and honest qualitative judgment. Do not invent audience scores, measured surprise, recall, visual tests, or independent review. Missing audience research does not excuse obvious correctable weaknesses. No single passing build, screenshot, or signature feature validates the entire experience.
+
+Working branches and draft experiments are valid for obtaining evidence. Do not mark ready, merge, publish, or deploy a purportedly completed result with known material failures or failed/missing essential validation. Respect release authority and required checks. If genuinely blocked, retain safely staged work where feasible, state precisely what remains and why, and do not claim completion. Audit-only work reports findings without unauthorized edits. Stop when the actual goal is realized and further improvements would not materially benefit it within scope.
